@@ -1,0 +1,1 @@
+Seite zur Bot-Konfiguration
