@@ -14,3 +14,5 @@ Der Einladungslink folgt in Kürze.
 Der Bot kann [hier](https://discord.gg/hj6DqeaQJS) getestet werden.
 
 ## Wichtige Seiten
+* [[Konfiguration]]
+* [[Funktionsliste]]
