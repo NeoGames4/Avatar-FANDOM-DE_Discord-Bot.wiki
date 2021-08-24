@@ -1,0 +1,1 @@
+Falls weitere Fragen bestehen, so darfst Du sie gerne jederzeit auf dem [Testserver](https://discord.gg/hj6DqeaQJS) des Bots stellen. Dort ist des Weiteren die Möglichkeit geboten, den Bot zu testen und dessen Entwicklung mitzuverfolgen / zu beeinflussen.
