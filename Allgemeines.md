@@ -1,0 +1,1 @@
+Allgemeines zum Bot
