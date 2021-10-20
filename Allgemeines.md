@@ -42,7 +42,8 @@ Die folgenden Berechtigungen werden für ein weitestgehend garantiertes Funktion
 - Nachrichten senden
 - Nachrichten verwalten
 - Links einbetten
-- Dateien anhängen
+- Dateien anhängen<br>
+Die folgenden Berechtigungen werden zur Gewährleistung eines weitestgehend garantierten Funktionieren des Bots empfohlen:
 - Nachrichtenverlauf anzeigen
 - Erwähne @everyone, @here und "Alle Rollen"
 - Reaktionen hinzufügen
