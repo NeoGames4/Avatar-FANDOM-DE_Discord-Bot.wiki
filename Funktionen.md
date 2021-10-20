@@ -222,11 +222,57 @@
 </html>
 
 ## Sonstiges
-* %urbandictionary < Wort >
-* %say < Satz >
-* %settings [< Einstellung >] [< Wert >]
-* %bot
-* %privacy-policy
+<html>
+<table style="undefined;table-layout: fixed; width: 681px">
+<colgroup>
+<col style="width: 150px">
+<col style="width: 210px">
+<col style="width: 100px">
+<col style="width: 221px">
+</colgroup>
+<thead>
+  <tr>
+    <th>Befehl</th>
+    <th>Beschreibung</th>
+    <th>Aliase</th>
+    <th>Beispiele</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>%urbandictionary &lt;Wort&gt;</td>
+    <td>Gibt die Definition eines Wortes gemäß Urban Dictionary wieder (überwiegend auf Englisch)</td>
+    <td>%urban</td>
+    <td>%urbandictionary Aang</td>
+  </tr>
+  <tr>
+    <td>%say &lt;Text&gt;</td>
+    <td>Sendet eine Nachricht im Namen des Bots</td>
+    <td>/</td>
+    <td>%say Hallo!</td>
+  </tr>
+  <tr>
+    <td>%settings [&lt;Einstellungs-ID&gt;] [&lt;Wert&gt;]</td>
+    <td>Öffnet eine Übersicht über die Einstellungen des Bots auf diesem Server (falls keine Argumente gegeben sind)</td>
+    <td>%einstellungen</td>
+    <td>%settings<br>%settings prefix w!</td>
+  </tr>
+  <tr>
+    <td>%bot</td>
+    <td>Gibt Informationen über den Bot wieder</td>
+    <td>/</td>
+    <td>%bot</td>
+  </tr>
+  <tr>
+    <td>%privacy-policy</td>
+    <td>Gibt die Datenschutzerklärung des Bots wieder</td>
+    <td>%privacy</td>
+    <td>%privacy-policy</td>
+  </tr>
+</tbody>
+</table>
+</html>
+
 ## Pet- und Currency
 ### Geld verdienen
 * %work
