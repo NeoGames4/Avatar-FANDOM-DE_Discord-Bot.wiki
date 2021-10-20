@@ -1,4 +1,5 @@
-Allgemeine Informationen zum Bot im Überblick.
+Allgemeine Informationen zum Bot im Überblick.<br>
+Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]].
 <html>
 <table>
 <caption>Avatar Fandom DE</caption>
