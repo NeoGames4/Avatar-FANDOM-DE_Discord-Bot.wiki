@@ -106,12 +106,63 @@
 </html>
 
 ## Tools
-* %user
-* %guild
-* %dice [< Maximum >]
-* %calc [< Term >]
-* %iss
-* %wiktionary < Wort >
+<html>
+<table style="undefined;table-layout: fixed; width: 682px">
+<colgroup>
+<col style="width: 150px">
+<col style="width: 210px">
+<col style="width: 100px">
+<col style="width: 222px">
+</colgroup>
+<thead>
+  <tr>
+    <th>Befehl</th>
+    <th>Beschreibung</th>
+    <th>Aliase</th>
+    <th>Beispiele</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>%user [&lt;Benutzername#Tag|ID|@Erwähnung&gt;]</td>
+    <td>Gibt Benutzerstatistiken zurück</td>
+    <td>%benutzer</td>
+    <td>%user<br>%user @T19S<br>%user Korra2000#1234<br>%user 360101926404358144</td>
+  </tr>
+  <tr>
+    <td>%guild</td>
+    <td>Gibt Serverstatistiken wieder</td>
+    <td>%server</td>
+    <td>%guild</td>
+  </tr>
+  <tr>
+    <td>%dice [&lt;Maximum&gt;]</td>
+    <td>Gibt eine Zufallszahl von eins bis sechs, beziehungsweise dem gesetzten Maximum zurück</td>
+    <td>/</td>
+    <td>%dice<br>%dice 10</td>
+  </tr>
+  <tr>
+    <td>%calc [&lt;Term&gt;]</td>
+    <td>Berechnet die gestellte Aufgabe oder stellt ein Problem, falls kein Term gegeben ist</td>
+    <td>/</td>
+    <td>%calc<br>%calc 12*4<br>%calc abs (-log ( sqrt ( cqrt ( 2^5 * 2) + ((4 * 12) % 3) ) + sin(acos(1)) + (cos(asin(0)) * tan(0) + atan(e0)) + 53 ) / (e2 - (e2 - 2)))</td>
+  </tr>
+  <tr>
+    <td>%iss</td>
+    <td>Gibt Daten der ISS und des nächsten Raketenstarts zurück</td>
+    <td>/</td>
+    <td>%iss</td>
+  </tr>
+  <tr>
+    <td>%wiktionary &lt;Wort&gt;</td>
+    <td>Gibt Informationen wie die Definition eines Wortes aus dem Wiktionary zurück</td>
+    <td>%dict</td>
+    <td>%wiktionary Wort</td>
+  </tr>
+</tbody>
+</table>
+</html>
+
 ## Avatar
 * %iroh
 * %fact
