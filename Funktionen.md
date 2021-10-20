@@ -1,19 +1,110 @@
 # Befehle
 ## Wiki
-* %news
-* %search < Suchbegriff >
-* %get < Seite >
-* %adm
-* %blogs
-* %poll
-* %guide
-* %layouts
-* %useful-links
-* %top
-* %verify [< Benutzername >]
-* %discord
-* %stats [< Statistik-ID >] [< Tage >]
-* %wiki
+<html>
+<table style="undefined;table-layout: fixed; width: 602px">
+<colgroup>
+<col style="width: 154px">
+<col style="width: 216px">
+<col style="width: 100px">
+<col style="width: 200px">
+</colgroup>
+<thead>
+  <tr>
+    <th>Befehl</th>
+    <th>Beschreibung</th>
+    <th>Aliase</th>
+    <th>Beispiele</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>%news</td>
+    <td>Gibt Neuigkeiten der Wiki-Startseite zurück</td>
+    <td>/</td>
+    <td>%news</td>
+  </tr>
+  <tr>
+    <td>%search &lt;Suchbegriff&gt;</td>
+    <td>Gibt Suchergebnisse aus dem Wiki zurück</td>
+    <td>%suche</td>
+    <td>%search Aang</td>
+  </tr>
+  <tr>
+    <td>%get &lt;Seite|Bild&gt;</td>
+    <td>Gibt einen Artikel, eine Benutzerseite oder ein Bild aus dem Wiki wieder. Um eine Kategorie zu laden, Artikelnamen und Kategorie mit einem | trennen. Es kann ein Fragezeichen als Argument angegeben werden, um einen zufälligen Artikel zu erhalten</td>
+    <td>%artikel</td>
+    <td>%get Aang<br>%get Benutzer:NeoGames4<br>%get Zuko|Geschichte<br>%get Aang beim Jasmin-Drachen.png</td>
+  </tr>
+  <tr>
+    <td>%adm</td>
+    <td>Gibt den Artikel des Monats zurück</td>
+    <td>/</td>
+    <td>%adm</td>
+  </tr>
+  <tr>
+    <td>%blogs</td>
+    <td>Gibt die letzten drei Blogbeiträge in einem Menü zurück</td>
+    <td>%blog</td>
+    <td>%blogs</td>
+  </tr>
+  <tr>
+    <td>%poll</td>
+    <td>Gibt die aktuelle Umfrage zurück</td>
+    <td>%umfrage</td>
+    <td>%poll</td>
+  </tr>
+  <tr>
+    <td>%guide</td>
+    <td>Gibt eine Anfängerhilfe zurück</td>
+    <td>/</td>
+    <td>%guide</td>
+  </tr>
+  <tr>
+    <td>%layouts</td>
+    <td>Gibt Vorlagen beziehungsweise Layouts zu den jeweiligen Artikelthemen zurück</td>
+    <td>/</td>
+    <td>%layouts</td>
+  </tr>
+  <tr>
+    <td>%useful-links</td>
+    <td>Gibt eine Liste vieler nützlicher Links zurück</td>
+    <td>%links</td>
+    <td>%useful-links</td>
+  </tr>
+  <tr>
+    <td>%top</td>
+    <td>Gibt die aktuelle Nutzer-Rangliste der Wikipedia zurück</td>
+    <td>ranking</td>
+    <td>%top</td>
+  </tr>
+  <tr>
+    <td>%verify [&lt;Wiki-Nickname&gt;]</td>
+    <td>Verifiziert den Besitz eines FANDOM-Accounts (Argument nur nötig, falls der Discord-Nickname nicht dem Wiki-Nicknamen entspricht)</td>
+    <td>/</td>
+    <td>%verify<br>%verify NeoGames4</td>
+  </tr>
+  <tr>
+    <td>%discord</td>
+    <td>Gibt einen Einladungslink zum Discordserver des deutschsprachigen Avatar Wikis zurück</td>
+    <td>/</td>
+    <td>%discord</td>
+  </tr>
+  <tr>
+    <td>%stats [&lt;Statistik-ID&gt;] [&lt;Tage&gt;]</td>
+    <td>Gibt Statistiken über das Wiki und ihre Verläufe zurück</td>
+    <td>/</td>
+    <td>%stats<br>%stats edits<br>%stats articles 60</td>
+  </tr>
+  <tr>
+    <td>%wiki</td>
+    <td>Gibt aktuelle Aktivitäten im Wiki zurück</td>
+    <td>/</td>
+    <td>%wiki</td>
+  </tr>
+</tbody>
+</table>
+</html>
+
 ## Tools
 * %user
 * %guild
