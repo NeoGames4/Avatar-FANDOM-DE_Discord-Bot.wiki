@@ -164,11 +164,63 @@
 </html>
 
 ## Avatar
-* %iroh
-* %fact
-* %trivia-quiz
-* %map
-* %subreddit
+<html>
+<table style="undefined;table-layout: fixed; width: 682px">
+<colgroup>
+<col style="width: 150px">
+<col style="width: 210px">
+<col style="width: 100px">
+<col style="width: 222px">
+</colgroup>
+<thead>
+  <tr>
+    <th>Befehl</th>
+    <th>Beschreibung</th>
+    <th>Aliase</th>
+    <th>Beispiele</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>%iroh [&lt;Index&gt;]</td>
+    <td>Gibt ein Zitat von Iroh wieder (auf Englisch)</td>
+    <td>%quote<br>%zitat</td>
+    <td>%iroh<br>%iroh 22</td>
+  </tr>
+  <tr>
+    <td>%fact [&lt;Index&gt;]</td>
+    <td>Gibt einen Fakt über Avatar zurück</td>
+    <td>%fakt<br>%trivia</td>
+    <td>%fact<br>%fact 13</td>
+  </tr>
+  <tr>
+    <td>%trivia-quiz</td>
+    <td>Stellt eine Frage über das Avatar-Universum</td>
+    <td>%quiz</td>
+    <td>%trivia-quiz<br>%trivia-quiz 19</td>
+  </tr>
+  <tr>
+    <td>%map</td>
+    <td>Sendet Bilder von Karten über die Welt aus Avatar</td>
+    <td>%karte</td>
+    <td>%map</td>
+  </tr>
+  <tr>
+    <td>%subreddit</td>
+    <td>Gibt einen zufälligen Post aus dem r/AvatarMemes-Subreddit wieder</td>
+    <td>%meme</td>
+    <td>%subreddit</td>
+  </tr>
+  <tr>
+    <td>%whattodo &lt;Zeitintervall&gt;</td>
+    <td>Gibt eine zufällige Aktivität wieder, die in dem gegebenen Intervall zu erledigen wäre</td>
+    <td>/</td>
+    <td>%whattodo 2d4h13m8s<br>%whattodo 31m</td>
+  </tr>
+</tbody>
+</table>
+</html>
+
 ## Sonstiges
 * %urbandictionary < Wort >
 * %say < Satz >
