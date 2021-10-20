@@ -1,4 +1,4 @@
-Allgemeines zum Bot
+Allgemeine Informationen zum Bot im Überblick.
 <html>
 <table>
 <caption>Avatar Fandom DE</caption>
@@ -34,17 +34,84 @@ Allgemeines zum Bot
 </html>
 
 ## Beschreibung
+Der Bot bietet umfangreiche Funktionen rund um das deutschsprachige Avatar Fandom. So können beispielsweise Artikel, Statistiken, Letzte Änderungen, Blog-Beiträge und Benutzer in Discord aufgerufen, das Wiki durchsucht und Discord-Benutzer verifiziert werden. Dazu gibt es Funktionen wie eine automatische Ersetzung von Artikel-Erwähnungen wie "`[[Aang]]`" durch [Hyperlinks](https://de.wikipedia.org/wiki/Hyperlink), oder eine automatische Benachrichtigung nach der Festlegung des neuen Artikel des Monats. Des Weiteren ist der Bot gefüllt mit nützlichen Informationen für künftige Wiki-Autoren, interessanten Fakten rund um das Avatar-Universum und Iroh-Zitaten! Erwähnenswert ist zudem selbstverständlich das Currency- und Pet-System, welches erlaubt, ein virtuelles Haustier (beispielsweise ein Himmelsbison) zu besitzen und sich um dieses zu kümmern, um Level aufzusteigen und gegen andere im Kampf anzutreten.
+
 ## Berechtigungen
-Die folgenden Berechtigungen werden für ein weitestgehend garantiertes Funktionieren des Bots benötigt:
-- Rollen verwalten
-- Nicknames verwalten
-- WebHooks verwalten
-- Nachrichten senden
-- Nachrichten verwalten
-- Links einbetten
-- Dateien anhängen<br>
-Die folgenden Berechtigungen werden zur Gewährleistung eines weitestgehend garantierten Funktionieren des Bots empfohlen:
-- Nachrichtenverlauf anzeigen
-- Erwähne @everyone, @here und "Alle Rollen"
-- Reaktionen hinzufügen
-- Externe Emojis verwenden
+<html>
+<table style="undefined;table-layout: fixed; width: 748px">
+<colgroup>
+<col style="width: 165px">
+<col style="width: 197px">
+<col style="width: 386px">
+</colgroup>
+<thead>
+  <tr>
+    <th>Berechtigungstitel</th>
+    <th>Berechtigungstitel (original)</th>
+    <th>Anmerkung</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Nachrichten senden</td>
+    <td>Send messages</td>
+    <td>Wird vorausgesetzt</td>
+  </tr>
+  <tr>
+    <td>Links einbetten</td>
+    <td>Embed links</td>
+    <td>Wird vorausgesetzt</td>
+  </tr>
+  <tr>
+    <td>Dateien anhängen</td>
+    <td>Attach files</td>
+    <td>Wird vorausgesetzt</td>
+  </tr>
+  <tr>
+    <td>Nachrichten verwalten</td>
+    <td>Manage messages</td>
+    <td>Strikt empfohlen (für mehrere Funktionen vorausgesetzt)</td>
+  </tr>
+  <tr>
+    <td>Rollen verwalten</td>
+    <td>Manage roles</td>
+    <td>Strikt empfohlen (für das Verifikationssystem vorausgesetzt)</td>
+  </tr>
+  <tr>
+    <td>Nicknames verwalten</td>
+    <td>Manage nicknames</td>
+    <td>Strikt empfohlen (für das Verifikationssystem vorausgesetzt)</td>
+  </tr>
+  <tr>
+    <td>WebHooks verwalten</td>
+    <td>Manage webhooks</td>
+    <td>Strikt empfohlen (für die Hyperlink-Konvertierung vorausgesetzt)</td>
+  </tr>
+  <tr>
+    <td>Reaktionen hinzufügen</td>
+    <td>Add reactions</td>
+    <td>Strikt empfohlen (speziell für die Hyperlink-Konvertierung nützlich, wird in weiteren Systemen verwendet)</td>
+  </tr>
+  <tr>
+    <td>Nachrichtenverlauf anzeigen</td>
+    <td>Read message history</td>
+    <td>Empfohlen</td>
+  </tr>
+  <tr>
+    <td>Erwähne @everyone, @here und "Alle Rollen"</td>
+    <td>Mention @everyone, @here and all roles</td>
+    <td>Empfohlen</td>
+  </tr>
+  <tr>
+    <td>Externe Emojis verwende</td>
+    <td>Use external emojis</td>
+    <td>Empfohlen</td>
+  </tr>
+  <tr>
+    <td>Administrator</td>
+    <td>Administrator</td>
+    <td>Empfohlen (um Fehler welche durch einen Mangel einer Berechtigung entstehen könnten vollkommen zu präventieren)</td>
+  </tr>
+</tbody>
+</table>
+</html>
