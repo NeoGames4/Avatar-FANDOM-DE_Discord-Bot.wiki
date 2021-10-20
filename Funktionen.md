@@ -273,6 +273,46 @@
 </table>
 </html>
 
+## Hilfemenüs
+<html>
+<table style="undefined;table-layout: fixed; width: 697px">
+<colgroup>
+<col style="width: 153px">
+<col style="width: 215px">
+<col style="width: 102px">
+<col style="width: 227px">
+</colgroup>
+<thead>
+  <tr>
+    <th>Befehl</th>
+    <th>Beschreibung</th>
+    <th>Aliase</th>
+    <th>Beispiele</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>%help [&lt;Befehl&gt;]</td>
+    <td>Öffnet ein Hilfemenü über alle gängigen (Obigen) Befehle</td>
+    <td>%hilfe</td>
+    <td>%help<br>%help get</td>
+  </tr>
+  <tr>
+    <td>.help</td>
+    <td>Öffnet ein Hilfemenü zu den Shortcuts</td>
+    <td>/</td>
+    <td>.help</td>
+  </tr>
+  <tr>
+    <td>%help currency</td>
+    <td>Öffnet ein Hilfemenü bezüglich des Currency- und Pet-Systems</td>
+    <td>/</td>
+    <td>%help currency</td>
+  </tr>
+</tbody>
+</table>
+</html>
+
 ## Pet- und Currency
 ### Geld verdienen
 * %work
@@ -296,10 +336,6 @@
 * .ansprechend
 * .< Seite >
 * .?
-## Hilfe
-* %help [< Befehl >]
-* %help currency
-* .help
 
 # Benachrichtigungen
 * AdM-Benachrichtigung
