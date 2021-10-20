@@ -15,4 +15,4 @@ Der Bot kann [hier](https://discord.gg/hj6DqeaQJS) getestet werden.
 
 ## Wichtige Seiten
 * [[Konfiguration]]
-* [[Funktionsliste]]
+* [[Funktionen]]
