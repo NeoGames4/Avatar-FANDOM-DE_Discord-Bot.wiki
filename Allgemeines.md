@@ -104,9 +104,9 @@ Der Bot bietet umfangreiche Funktionen rund um das deutschsprachige Avatar Fando
     <td>Empfohlen</td>
   </tr>
   <tr>
-    <td>Externe Emojis verwende</td>
+    <td>Externe Emojis verwenden</td>
     <td>Use external emojis</td>
-    <td>Empfohlen</td>
+    <td>Empfohlen (um Designfehler beispielsweise im Pet-Shop zu vermeiden)</td>
   </tr>
   <tr>
     <td>Administrator</td>
