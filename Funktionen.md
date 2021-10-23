@@ -1,3 +1,4 @@
+Eine schnelle Übersicht über alle Funktionen.
 # Befehle
 ## Wiki
 <html>
@@ -314,33 +315,133 @@
 </html>
 
 ## Pet- und Currency
-### Geld verdienen
-* %work
-* %gamble [< Einsatz >]
-* %daily
-### Gegenstände
-* %sell < Anzahl > < Gegenstand >
-* %buy [< Produkt >]
-### Status
-* %profile [< @Mention >]
-* %pet
-### Haustiersystem
-* %pet feed
-* %pet play
-* %pet train
-* %pet duel < @Mention > < Betrag >
-* %pet buy [< Haustier-Typ >] [< Name >]
+<html>
+<table style="undefined;table-layout: fixed; width: 965px">
+<colgroup>
+<col style="width: 190px">
+<col style="width: 267px">
+<col style="width: 99px">
+<col style="width: 127px">
+<col style="width: 282px">
+</colgroup>
+<thead>
+  <tr>
+    <th>Befehl</th>
+    <th>Beschreibung</th>
+    <th>Cooldown</th>
+    <th>Aliase</th>
+    <th>Beispiele</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>%work</td>
+    <td>Stellt dem Anwender einen kleinen virtuellen Geldbetrag aus, welcher vom Level, dem Zufall und einer erfolgreichen Aufgabenlösung abhängt</td>
+    <td>1 h</td>
+    <td>/</td>
+    <td>%work</td>
+  </tr>
+  <tr>
+    <td>%gamble [&lt;Einsatz&gt;]</td>
+    <td>Verwettet den gesetzten virtuellen Geldbetrag, wodurch entweder ein Gewinn oder ein Verlust entsteht. Dieser macht einen zufälligen Anteil des Einsatzes aus</td>
+    <td>30 s</td>
+    <td>/</td>
+    <td>%gamble 10</td>
+  </tr>
+  <tr>
+    <td>%daily</td>
+    <td>Löst das Privileg einer täglichen Belohnung – aus virtuellem Geld bestehend – ein</td>
+    <td>/ (erneut ab 00:00 Uhr nutzbar)</td>
+    <td>/</td>
+    <td>%daily</td>
+  </tr>
+  <tr>
+    <td>%inventory</td>
+    <td>Zeigt alle Deine Gegenstände, sowie dessen Wert</td>
+    <td>/</td>
+    <td>/</td>
+    <td>%inventory</td>
+  </tr>
+  <tr>
+    <td>%sell &lt;Anzahl&gt; &lt;Gegenstand&gt;</td>
+    <td>Verkauft eine gewisse Anzahl von Gegenständen für den entsprechenden Wert</td>
+    <td>/</td>
+    <td>/</td>
+    <td>%sell 1 Bimsstein</td>
+  </tr>
+  <tr>
+    <td>%buy [&lt;Produkt&gt;]</td>
+    <td>Öffnet den Shop beziehungsweise ermöglicht es, gewisse Produkte zu erwerben</td>
+    <td>/</td>
+    <td>%shop</td>
+    <td>%buy Haustierkaffee<br>%shop</td>
+  </tr>
+  <tr>
+    <td>%profile [&lt;@Erwähnung|ranking&gt;]</td>
+    <td>Gibt Informationen über ein Benutzerprofil wieder oder ermöglicht es, eines zu erstellen. Durch die Angabe von "ranking" kann eine serverweite Rangliste ausgegeben werden</td>
+    <td>/</td>
+    <td>%balance</td>
+    <td>%profile<br>%profile @NeoGames4<br>%profile ranking</td>
+  </tr>
+  <tr>
+    <td>%pet</td>
+    <td>Zeigt Informationen zum Haustiersystem oder Haustier</td>
+    <td>/</td>
+    <td>%haustier</td>
+    <td>%pet</td>
+  </tr>
+  <tr>
+    <td>%pet feed</td>
+    <td>Füttert das Haustier</td>
+    <td>/</td>
+    <td>%pet füttern<br>%haustier füttern</td>
+    <td>%pet feed</td>
+  </tr>
+  <tr>
+    <td>%pet play</td>
+    <td>Spielt mit dem Haustier</td>
+    <td>/</td>
+    <td>%pet spielen</td>
+    <td>%pet play</td>
+  </tr>
+  <tr>
+    <td>%pet train</td>
+    <td>Trainiert das Haustier</td>
+    <td>/</td>
+    <td>%pet trainieren</td>
+    <td>%pet train</td>
+  </tr>
+  <tr>
+    <td>%pet duel &lt;@Erwähnung&gt; &lt;Betrag&gt;</td>
+    <td>Ermöglicht es, gegen andere Benutzer anzutreten und Geld zu verdienen (es kann auch um negative Beträge gespielt werden [falls der eigentlich überlegene Gegner nicht aufpasst ;)])</td>
+    <td>/</td>
+    <td>%pet fight</td>
+    <td>%pet duel @NeoGames4 100</td>
+  </tr>
+  <tr>
+    <td>%pet buy [&lt;Tierart&gt;] [&lt;Name&gt;]</td>
+    <td>Öffnet eine Kaufübersicht beziehungsweise kauft ein Haustier</td>
+    <td>/</td>
+    <td>/</td>
+    <td>%pet buy<br>%pet buy Luftbison Naga</td>
+  </tr>
+</tbody>
+</table>
+</html>
+
 ## Shortcuts
-* .lesenswert
-* .exzellent
-* .ansprechend
-* .< Seite >
-* .?
+* `.lesenswert`
+* `.exzellent`
+* `.ansprechend`
+* `.<Seite>`
+* `.?`
+<br>Siehe [[Shortcuts]]
 
 # Benachrichtigungen
 * AdM-Benachrichtigung
 * Letzte Änderungen-Benachrichtigung
+<br>Siehe [[Benachrichtigungen]]
 
 # Sonstiges
-* Artikel-Hyperlink-Einbettung
-* Verifikationssystem
+* Artikel-Hyperlink-Einbettung ([[Artikel-Hyperlink-Einbettung]])
+* Verifikationssystem ([[Verifikationssystem]])
