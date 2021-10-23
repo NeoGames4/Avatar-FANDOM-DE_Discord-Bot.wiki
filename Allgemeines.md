@@ -31,6 +31,10 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
  <th>Testserver</th>
  <td><a href="https://discord.gg/hj6DqeaQJS">Hier klicken</a></td>
 </tr>
+<tr>
+ <th>Geburtstag</th>
+ <td>21. November 2020, ~23:27 Uhr</td>
+</tr>
 </table>
 </html>
 
