@@ -1,15 +1,15 @@
 Allgemeine Informationen zum Bot im Überblick.<br>
-Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]].
+Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schritt-für-Schritt-Erklärung für den Einladungs- und Konfigurationsprozess findest Du [[hier|Konfiguration]].
 <html>
 <table>
 <caption>Avatar Fandom DE</caption>
 <tr>
  <th>Version</th>
- <td>>= 1.0.807</td>
+ <td>>= 1.0.808</td>
 </tr>
 <tr>
  <th>Entwicklungsstadium</th>
- <td><a href="">Alpha</a></td>
+ <td><a href="">Public Beta</a></td>
 </tr>
 <tr>
  <th>Programmiersprache</th>
@@ -25,7 +25,7 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]].
 </tr>
 <tr>
  <th>Einladungslink</th>
- <td><a href="">Folgt in Kürze</a></td>
+ <td><a href="https://discord.com/oauth2/authorize?client_id=779835391317508136&permissions=940042304&scope=bot">Hier klicken</a></td>
 </tr>
 <tr>
  <th>Testserver</th>
