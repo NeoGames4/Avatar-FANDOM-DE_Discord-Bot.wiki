@@ -12,6 +12,10 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
  <td><a href="">Public Beta</a></td>
 </tr>
 <tr>
+ <th>Geburtstag</th>
+ <td>21. November 2020, ~23:27 Uhr</td>
+</tr>
+<tr>
  <th>Programmiersprache</th>
  <td>Java 8</td>
 </tr>
@@ -30,10 +34,6 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 <tr>
  <th>Testserver</th>
  <td><a href="https://discord.gg/hj6DqeaQJS">Hier klicken</a></td>
-</tr>
-<tr>
- <th>Geburtstag</th>
- <td>21. November 2020, ~23:27 Uhr</td>
 </tr>
 </table>
 </html>
