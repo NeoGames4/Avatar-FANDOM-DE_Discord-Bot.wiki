@@ -5,7 +5,7 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 <caption>Avatar Fandom DE</caption>
 <tr>
  <th>Version</th>
- <td>1.0.808</td>
+ <td>1.0.811</td>
 </tr>
 <tr>
  <th>Entwicklungsstadium</th>
@@ -42,7 +42,7 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 Der Bot bietet umfangreiche Funktionen rund um das deutschsprachige Avatar Fandom. So können beispielsweise Artikel, Statistiken, Letzte Änderungen, Blog-Beiträge und Benutzer in Discord aufgerufen, das Wiki durchsucht und Discord-Benutzer verifiziert werden. Dazu gibt es Funktionen wie eine automatische Ersetzung von Artikel-Erwähnungen wie "`[[Aang]]`" durch [Hyperlinks](https://de.wikipedia.org/wiki/Hyperlink), oder eine automatische Benachrichtigung nach der Festlegung des neuen Artikel des Monats. Des Weiteren ist der Bot gefüllt mit nützlichen Informationen für künftige Wiki-Autoren, interessanten Fakten rund um das Avatar-Universum und Iroh-Zitaten! Erwähnenswert ist zudem selbstverständlich das Currency- und Pet-System, welches erlaubt, ein virtuelles Haustier (beispielsweise ein Himmelsbison) zu besitzen und sich um dieses zu kümmern, um Level aufzusteigen und gegen andere im Kampf anzutreten.
 
 ## Changelog
-### Changelog für 1.0.808:
+### Changelog für 1.0.808/.809/.810/.811:
 * Wechsel vom Reaktionsnavigationssystem auf Buttons
 * Neue Befehle wie `%news`, `%wiktionary` oder `%stats`
 * RecentChanges-Notification
@@ -50,7 +50,7 @@ Der Bot bietet umfangreiche Funktionen rund um das deutschsprachige Avatar Fando
 * Überarbeitung von `%guide`, `%layouts`, `%privacy-policy`, `%wiki`, `%trivia-quiz`, `%adm` und vielem mehr (praktisch allem)
 * Sämtliche Bugfixes
 * Sämtliche weitere Funktionen (zu viele, um sie aufzuzählen [beziehungsweise um mich dran zu erinnern] ,:))<br>
-– 24. Oktober 2021, 16:16 Uhr
+– 24. Oktober 2021, 18:38 Uhr
 
 ## Berechtigungen
 <html>
