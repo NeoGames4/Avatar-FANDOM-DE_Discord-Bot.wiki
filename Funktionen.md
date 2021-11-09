@@ -254,7 +254,7 @@ Eine schnelle Übersicht über alle Funktionen.
   </tr>
   <tr>
     <td>%settings [&lt;Einstellungs-ID&gt;] [&lt;Wert&gt;]</td>
-    <td>Öffnet eine Übersicht über die Einstellungen des Bots auf diesem Server (falls keine Argumente gegeben sind)</td>
+    <td>Öffnet eine Übersicht über die Einstellungen des Bots auf diesem Server (falls keine Argumente gegeben sind). Setzt die Berechtigung "Server verwalten" ("Manage server") voraus</td>
     <td>%einstellungen</td>
     <td>%settings<br>%settings prefix w!</td>
   </tr>
