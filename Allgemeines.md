@@ -25,7 +25,7 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 </tr>
 <tr>
  <th>Serveranzahl</th>
- <td>>= 2</td>
+ <td>>= 3</td>
 </tr>
 <tr>
  <th>Einladungslink</th>
