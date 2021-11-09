@@ -44,7 +44,7 @@ Der Bot bietet umfangreiche Funktionen rund um das deutschsprachige Avatar Fando
 ## Changelog
 ### Changelog für 1.0.812:
 * Bug-Fix: Der `%adm`-Befehl sowie die AdM-Benachrichtigung funktionieren wieder
-* Bug-Fix: Der Bot antwortet nicht länger per Direktnachricht mit Fehlermeldungen, wenn er in einem Kanal mit für ihn mangelnden Berechtigungen nicht adressiert wird
+* Bug-Fix: Der Bot antwortet nicht länger per Direktnachricht mit Fehlermeldungen, wenn er in einem Kanal mit für ihn mangelnden Berechtigungen nicht adressiert wird<br>
 – 09. November 2021, 17:59 Uhr
 ### Changelog für 1.0.808/.809/.810/.811:
 * Wechsel vom Reaktionsnavigationssystem auf Buttons
