@@ -342,8 +342,8 @@ Eine schnelle Übersicht über alle Funktionen.
     <td>%work</td>
   </tr>
   <tr>
-    <td>%gamble [&lt;Einsatz&gt;]</td>
-    <td>Verwettet den gesetzten virtuellen Geldbetrag, wodurch entweder ein Gewinn oder ein Verlust entsteht. Dieser macht einen zufälligen Anteil des Einsatzes aus</td>
+    <td>%gamble [&lt;Einsatz|all&gt;]</td>
+    <td>Verwettet den gesetzten virtuellen Geldbetrag, wodurch entweder ein Gewinn oder ein Verlust entsteht. Dieser macht einen zufälligen Anteil (mindestens die Hälfte) des Einsatzes aus</td>
     <td>30 s</td>
     <td>/</td>
     <td>%gamble 10</td>
@@ -380,7 +380,7 @@ Eine schnelle Übersicht über alle Funktionen.
     <td>%profile [&lt;@Erwähnung|ranking&gt;]</td>
     <td>Gibt Informationen über ein Benutzerprofil wieder oder ermöglicht es, eines zu erstellen. Durch die Angabe von "ranking" kann eine serverweite Rangliste ausgegeben werden</td>
     <td>/</td>
-    <td>%balance</td>
+    <td>%profil<br>%balance<br>%money</td>
     <td>%profile<br>%profile @NeoGames4<br>%profile ranking</td>
   </tr>
   <tr>
