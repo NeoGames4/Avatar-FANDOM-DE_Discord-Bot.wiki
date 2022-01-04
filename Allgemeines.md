@@ -5,7 +5,7 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 <caption>Avatar Fandom DE</caption>
 <tr>
  <th>Version</th>
- <td>1.0.814</td>
+ <td>1.0.815</td>
 </tr>
 <tr>
  <th>Entwicklungsstadium</th>
@@ -42,7 +42,11 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 Der Bot bietet umfangreiche Funktionen rund um das deutschsprachige Avatar Fandom. So können beispielsweise Artikel, Statistiken, Letzte Änderungen, Blog-Beiträge und Benutzer in Discord aufgerufen, das Wiki durchsucht und Discord-Benutzer verifiziert werden. Dazu gibt es Funktionen wie eine automatische Ersetzung von Artikel-Erwähnungen wie "`[[Aang]]`" durch [Hyperlinks](https://de.wikipedia.org/wiki/Hyperlink), oder eine automatische Benachrichtigung nach der Festlegung des neuen Artikel des Monats. Des Weiteren ist der Bot gefüllt mit nützlichen Informationen für künftige Wiki-Autoren, interessanten Fakten rund um das Avatar-Universum und Iroh-Zitaten! Erwähnenswert ist zudem selbstverständlich das Currency- und Pet-System, welches erlaubt, ein virtuelles Haustier (beispielsweise ein Himmelsbison) zu besitzen und sich um dieses zu kümmern, um Level aufzusteigen und gegen andere im Kampf anzutreten.
 
 ## Changelog
-### Changelog für 1.0.814 und neuere:
+### Changelog für 1.0.815 und neuere:
+* Optimierungen beim Lesen des Artikel des Monats (AdM)
+* Fehler behoben (AdM konnte nicht geladen werden [sowohl bei `%adm`, als auch bei der AdM-Benachrichtigung])
+– 05. Januar 2022, 00:57 Uhr
+### Changelog für 1.0.814:
 * `%gamble all` hinzugefügt
 * Cooldown für `%gamble` von 30 auf 5 Sekunden reduziert
 * Gewinn/Verlust auf ein Minimum von der Hälfte des Einsatzes begrenzt
