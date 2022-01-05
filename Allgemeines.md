@@ -44,7 +44,7 @@ Der Bot bietet umfangreiche Funktionen rund um das deutschsprachige Avatar Fando
 ## Changelog
 ### Changelog für 1.0.815 und neuere:
 * Optimierungen beim Lesen des Artikel des Monats (AdM)
-* Fehler behoben (AdM konnte nicht geladen werden [sowohl bei `%adm`, als auch bei der AdM-Benachrichtigung])
+* Fehler behoben (AdM konnte nicht geladen werden [sowohl bei `%adm`, als auch bei der AdM-Benachrichtigung])<br>
 – 05. Januar 2022, 00:57 Uhr
 ### Changelog für 1.0.814:
 * `%gamble all` hinzugefügt
