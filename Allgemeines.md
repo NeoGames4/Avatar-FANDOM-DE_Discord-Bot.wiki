@@ -5,7 +5,7 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 <caption>Avatar Fandom DE</caption>
 <tr>
  <th>Version</th>
- <td>1.0.820</td>
+ <td>1.0.822</td>
 </tr>
 <tr>
  <th>Entwicklungsstadium</th>
@@ -42,7 +42,17 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 Der Bot bietet umfangreiche Funktionen rund um das deutschsprachige Avatar Fandom. So können beispielsweise Artikel, Statistiken, Letzte Änderungen, Blog-Beiträge und Benutzer in Discord aufgerufen, das Wiki durchsucht und Discord-Benutzer verifiziert werden. Dazu gibt es Funktionen wie eine automatische Ersetzung von Artikel-Erwähnungen wie "`[[Aang]]`" durch [Hyperlinks](https://de.wikipedia.org/wiki/Hyperlink), oder eine automatische Benachrichtigung nach der Festlegung des neuen Artikel des Monats. Des Weiteren ist der Bot gefüllt mit nützlichen Informationen für künftige Wiki-Autoren, interessanten Fakten rund um das Avatar-Universum und Iroh-Zitaten! Erwähnenswert ist zudem selbstverständlich das Currency- und Pet-System, welches erlaubt, ein virtuelles Haustier (beispielsweise ein Himmelsbison) zu besitzen und sich um dieses zu kümmern, um Level aufzusteigen und gegen andere im Kampf anzutreten.
 
 ## Changelog
-### Changelog für 1.0.820 und neuere:
+### Changelog für 1.0.822 und neuere
+* `%help currency`, `%profile`, `%pet`, `%shop` und `%inventory` unterstützen nun ebenfalls die Navigation durch Buttons
+* Durch `%tictactoe <@Erwähnung>` können andere Servermitglieder zu einer Runde Tic Tac Toe herausgefordert werden
+* `%offer <Anzahl> <Gegenstand> <@Erwähnung> <Preis>` erlaubt es, Gegenstände zu verhandeln
+* Durch einen Button unter `%inventory` lässt sich das Inventar alphabetisch oder nach Wert sortieren
+* Der Trainieren-Button für `%pet` wird jetzt besser unterstützt
+* `%user` verweist nun über einen Button auf das entsprechende Benutzerprofil (falls vorhanden)
+* Der Haustierkaffee kostet ab sofort lediglich 300 ❂ statt 500 ❂ und füllt die Müdigkeitsleiste des Haustieres vollständig auf
+* Fehler behoben<br>
+– 11. April 2022, 19:50 Uhr
+### Changelog für 1.0.820
 * `%pet` unterstützt nun Buttons
 * Das künftige `%settings`-Menü wurde in einer temporären und eingeschränkten Version übernommen
 * Artikel-Erwähnungen-Hyperlinks-Darstellung aktualisiert (Wechsel zum alten Design, die Linkvorschau-Embeds bleiben jedoch weiterhin deaktiviert)
