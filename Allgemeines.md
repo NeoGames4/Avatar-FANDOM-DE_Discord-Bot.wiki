@@ -48,6 +48,7 @@ Der Bot bietet umfangreiche Funktionen rund um das deutschsprachige Avatar Fando
 * Button-Navigation zum `%pet buy`-Menü hinzugefügt
 * Der Haustierkaffee kostet jetzt 550 ❂ statt 300 ❂ (der Preis wird sich vermutlich künftig erneut ändern)
 * Das Profilranking durch `%profile ranking` zeigt nun auch die Nicknamen der entsprechenden Nutzer*innen
+* Der "Profil öffnen"-Button sendet nicht länger eine neue Nachricht, sondern aktualisiert die derzeitig Betrachtete
 * Fix: `%tictactoe <@Erwähnung>` funktioniert jetzt einwandfrei
 * Fix: `%offer` funktioniert ebenfalls einwandfrei – auch mit Kassetten!
 * Sämtliche weitere Fehlerbehoben<br>
