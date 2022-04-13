@@ -5,7 +5,7 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 <caption>Avatar Fandom DE</caption>
 <tr>
  <th>Version</th>
- <td>1.0.822</td>
+ <td>1.0.823</td>
 </tr>
 <tr>
  <th>Entwicklungsstadium</th>
@@ -42,7 +42,17 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 Der Bot bietet umfangreiche Funktionen rund um das deutschsprachige Avatar Fandom. So können beispielsweise Artikel, Statistiken, Letzte Änderungen, Blog-Beiträge und Benutzer in Discord aufgerufen, das Wiki durchsucht und Discord-Benutzer verifiziert werden. Dazu gibt es Funktionen wie eine automatische Ersetzung von Artikel-Erwähnungen wie "`[[Aang]]`" durch [Hyperlinks](https://de.wikipedia.org/wiki/Hyperlink), oder eine automatische Benachrichtigung nach der Festlegung des neuen Artikel des Monats. Des Weiteren ist der Bot gefüllt mit nützlichen Informationen für künftige Wiki-Autoren, interessanten Fakten rund um das Avatar-Universum und Iroh-Zitaten! Erwähnenswert ist zudem selbstverständlich das Currency- und Pet-System, welches erlaubt, ein virtuelles Haustier (beispielsweise ein Himmelsbison) zu besitzen und sich um dieses zu kümmern, um Level aufzusteigen und gegen andere im Kampf anzutreten.
 
 ## Changelog
-### Changelog für 1.0.822 und neuere
+### Changelog für 1.0.823 und neuere
+* `%pet manage` und `%pet sell` hinzugefügt
+* Im Haustiershop unter `%pet buy` sind ab sofort auch Katzenhirsche, Drachen und Shirshus erhältlich
+* Button-Navigation zum `%pet buy`-Menü hinzugefügt
+* Der Haustierkaffee kostet jetzt 550 ❂ statt 300 ❂ (der Preis wird sich vermutlich künftig erneut ändern)
+* Das Profilranking durch `%profile ranking` zeigt nun auch die Nicknamen der entsprechenden Nutzer*innen
+* Fix: `%tictactoe <@Erwähnung>` funktioniert jetzt einwandfrei
+* Fix: `%offer` funktioniert ebenfalls einwandfrei – auch mit Kassetten!
+* Sämtliche weitere Fehlerbehoben<br>
+– 13. April 2022, 15:08 Uhr
+### Changelog für 1.0.822
 * `%help currency`, `%profile`, `%pet`, `%shop` und `%inventory` unterstützen nun ebenfalls die Navigation durch Buttons
 * Durch `%tictactoe <@Erwähnung>` können andere Servermitglieder zu einer Runde Tic Tac Toe herausgefordert werden
 * `%offer <Anzahl> <Gegenstand> <@Erwähnung> <Preis>` erlaubt es, Gegenstände zu verhandeln
