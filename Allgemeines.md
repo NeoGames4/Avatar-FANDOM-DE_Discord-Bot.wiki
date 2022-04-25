@@ -5,7 +5,7 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 <caption>Avatar Fandom DE</caption>
 <tr>
  <th>Version</th>
- <td>1.0.823</td>
+ <td>1.0.825</td>
 </tr>
 <tr>
  <th>Entwicklungsstadium</th>
@@ -21,7 +21,7 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 </tr>
 <tr>
  <th>Größe</th>
- <td>~11.03 MB</td>
+ <td>~11.1 MB</td>
 </tr>
 <tr>
  <th>Serveranzahl</th>
@@ -42,7 +42,27 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 Der Bot bietet umfangreiche Funktionen rund um das deutschsprachige Avatar Fandom. So können beispielsweise Artikel, Statistiken, Letzte Änderungen, Blog-Beiträge und Benutzer in Discord aufgerufen, das Wiki durchsucht und Discord-Benutzer verifiziert werden. Dazu gibt es Funktionen wie eine automatische Ersetzung von Artikel-Erwähnungen wie "`[[Aang]]`" durch [Hyperlinks](https://de.wikipedia.org/wiki/Hyperlink), oder eine automatische Benachrichtigung nach der Festlegung des neuen Artikel des Monats. Des Weiteren ist der Bot gefüllt mit nützlichen Informationen für künftige Wiki-Autoren, interessanten Fakten rund um das Avatar-Universum und Iroh-Zitaten! Erwähnenswert ist zudem selbstverständlich das Currency- und Pet-System, welches erlaubt, ein virtuelles Haustier (beispielsweise ein Himmelsbison) zu besitzen und sich um dieses zu kümmern, um Level aufzusteigen und gegen andere im Kampf anzutreten.
 
 ## Changelog
-### Changelog für 1.0.823 und neuere
+### Changelog für 1.0.824 und neuere
+* Haustiere laufen weg, wenn sie 30 Tage lang nicht gefüttert werden
+* Die drei Hilfemenüs (`%help`, `.help` und `%help currency`) sind ab sofort über Buttons untereinander verknüpft
+* `%daily`-Streaks samt Streak-Boni hinzugefügt
+* Tic-Tac-Toe lässt sich nun auch gegen den Bot spielen (`%tictactoe` fertiggestellt und `%tictactoe bot` hinzugefügt)
+* Pro-Mitglieder*innen können den Bot finanziell unterstützen und einige Vorteile beanspruchen (siehe `%pro`)
+* `%pro-member` hinzugefügt
+* Der Shop unter `%shop` wurde um Charaktere und Loot- und Spark-Boxen erweitert
+* `%characters` zur Verwaltung der Charaktere hinzugefügt
+* Es lassen sich nun Charaktere auswählen, um sie in Minispielen zu verwenden
+* Es gibt vier neue Gegenstände
+* Das System rund um die Elemente wurde überarbeitet und lässt sich jetzt über das `%skills`-Menü verwalten
+* Bändigungsfähigkeiten können mit Hilfe von Skillpoints und Sparks über `%train` trainiert werden
+* "Charaktere"- und "Fähigkeiten"-Buttons zu `%profile` hinzugefügt
+* Pro-Mitglieder*innen können mit `%setdescription` benutzerdefinierte `%profile`-Profilbeschreibungen konfigurieren
+* Das Ranking unter `%profile ranking` wurde in drei Kategorien aufgeteilt: XP, Geld und Besitz (außer Geld)
+* `%privacy` in `%legal` umbenannt: ab sofort gelten die Nutzungsbedingungen unter [[Rechtliches]]
+* Fix: Leerzeichen in `%work`-Rätseln stehen nicht länger am Rand eines Wortes
+* Sämtliche weitere Fehler behoben und Optimierungen getätigt<br>
+– 25. April 2022, 15:48 Uhr
+### Changelog für 1.0.823
 * `%pet manage` und `%pet sell` hinzugefügt
 * Im Haustiershop unter `%pet buy` sind ab sofort auch Katzenhirsche, Drachen und Shirshus erhältlich
 * Button-Navigation zum `%pet buy`-Menü hinzugefügt
@@ -51,7 +71,7 @@ Der Bot bietet umfangreiche Funktionen rund um das deutschsprachige Avatar Fando
 * Der "Profil öffnen"-Button sendet nicht länger eine neue Nachricht, sondern aktualisiert die derzeitig Betrachtete
 * Fix: `%tictactoe <@Erwähnung>` funktioniert jetzt einwandfrei
 * Fix: `%offer` funktioniert ebenfalls einwandfrei – auch mit Kassetten!
-* Sämtliche weitere Fehlerbehoben<br>
+* Sämtliche weitere Fehle rbehoben<br>
 – 13. April 2022, 15:08 Uhr
 ### Changelog für 1.0.822
 * `%help currency`, `%profile`, `%pet`, `%shop` und `%inventory` unterstützen nun ebenfalls die Navigation durch Buttons
