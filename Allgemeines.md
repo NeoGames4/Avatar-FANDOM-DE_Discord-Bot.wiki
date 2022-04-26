@@ -47,8 +47,9 @@ Der Bot bietet umfangreiche Funktionen rund um das deutschsprachige Avatar Fando
 * Die drei Hilfemenüs (`%help`, `.help` und `%help currency`) sind ab sofort über Buttons untereinander verknüpft
 * `%daily`-Streaks samt Streak-Boni hinzugefügt
 * Tic-Tac-Toe lässt sich nun auch gegen den Bot spielen (`%tictactoe` fertiggestellt und `%tictactoe bot` hinzugefügt)
-* Pro-Mitglieder*innen können den Bot finanziell unterstützen und einige Vorteile beanspruchen (siehe `%pro`)
+* Pro-Mitglieder können den Bot finanziell unterstützen und einige Vorteile beanspruchen (siehe `%pro`)
 * `%pro-member` hinzugefügt
+* Der Bot kann nun sowohl am 19. als auch am 28. Tag des Monats Servermitglieder über die AdM-Wahl benachrichtigen
 * Der Shop unter `%shop` wurde um Charaktere und Loot- und Spark-Boxen erweitert
 * `%characters` zur Verwaltung der Charaktere hinzugefügt
 * Es lassen sich nun Charaktere auswählen, um sie in Minispielen zu verwenden
@@ -56,7 +57,7 @@ Der Bot bietet umfangreiche Funktionen rund um das deutschsprachige Avatar Fando
 * Das System rund um die Elemente wurde überarbeitet und lässt sich jetzt über das `%skills`-Menü verwalten
 * Bändigungsfähigkeiten können mit Hilfe von Skillpoints und Sparks über `%train` trainiert werden
 * "Charaktere"- und "Fähigkeiten"-Buttons zu `%profile` hinzugefügt
-* Pro-Mitglieder*innen können mit `%setdescription` benutzerdefinierte `%profile`-Profilbeschreibungen konfigurieren
+* Pro-Mitglieder können mit `%setdescription` benutzerdefinierte `%profile`-Profilbeschreibungen konfigurieren
 * Das Ranking unter `%profile ranking` wurde in drei Kategorien aufgeteilt: XP, Geld und Besitz (außer Geld)
 * `%privacy` in `%legal` umbenannt: ab sofort gelten die Nutzungsbedingungen unter [[Rechtliches]]
 * Fix: Leerzeichen in `%work`-Rätseln stehen nicht länger am Rand eines Wortes
