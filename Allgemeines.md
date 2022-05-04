@@ -5,7 +5,7 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 <caption>Avatar Fandom DE</caption>
 <tr>
  <th>Version</th>
- <td>1.0.827</td>
+ <td>1.0.828</td>
 </tr>
 <tr>
  <th>Entwicklungsstadium</th>
