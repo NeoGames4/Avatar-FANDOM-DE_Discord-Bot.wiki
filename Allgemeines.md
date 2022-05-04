@@ -5,7 +5,7 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 <caption>Avatar Fandom DE</caption>
 <tr>
  <th>Version</th>
- <td>1.0.826</td>
+ <td>1.0.827</td>
 </tr>
 <tr>
  <th>Entwicklungsstadium</th>
@@ -42,7 +42,21 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 Der Bot bietet umfangreiche Funktionen rund um das deutschsprachige Avatar Fandom. So können beispielsweise Artikel, Statistiken, Letzte Änderungen, Blog-Beiträge und Benutzer in Discord aufgerufen, das Wiki durchsucht und Discord-Benutzer verifiziert werden. Dazu gibt es Funktionen wie eine automatische Ersetzung von Artikel-Erwähnungen wie "`[[Aang]]`" durch [Hyperlinks](https://de.wikipedia.org/wiki/Hyperlink), oder eine automatische Benachrichtigung nach der Festlegung des neuen Artikel des Monats. Des Weiteren ist der Bot gefüllt mit nützlichen Informationen für künftige Wiki-Autoren, interessanten Fakten rund um das Avatar-Universum und Iroh-Zitaten! Erwähnenswert ist zudem selbstverständlich das Currency- und Pet-System, welches erlaubt, ein virtuelles Haustier (beispielsweise ein Himmelsbison) zu besitzen und sich um dieses zu kümmern, um Level aufzusteigen und gegen andere im Kampf anzutreten.
 
 ## Changelog
-### Changelog für 1.0.824 und neuere
+### Changelog für 1.0.827 und neuere
+* `%settings`-Menü umstrukturiert (Pop-Up-Modals hinzugefügt)
+* `%adm-vote-role`-Befehl hinzugefügt, womit sich die AdM-Benachrichtigungsrolle zugewiesen oder entfernt lassen werden kann
+* `%shop`-Menü umstrukturiert
+* "Verwalten"-Button dem `%profile`-Menü beigefügt
+* `%profile manage` hinzugefügt
+* Konten lassen sich ab sofort ohne administrative Hilfe schließen
+* Pro-Mitglieder gewinnen nur noch Gegenstände im Wert von über 100 ❂ durch `%daily` und können zudem auch ultra-seltene Gegenstände erhalten
+* `%pro` aktualisiert
+* Auf eine genderneutrale und gerechte Sprache gewechselt
+* `%train` ermöglicht jetzt ein schnelleres Sammeln von Skillpoints
+* `%tictactoe bot` erwidert nun mehr XP
+* Fehler korrigiert, Software aktualisiert und Verhalten teilweise optimiert<br>
+– 04. Mai 2022, 21:36 Uhr
+### Changelog für 1.0.824
 * Haustiere laufen weg, wenn sie 30 Tage lang nicht gefüttert werden
 * Die drei Hilfemenüs (`%help`, `.help` und `%help currency`) sind ab sofort über Buttons untereinander verknüpft
 * `%daily`-Streaks samt Streak-Boni hinzugefügt
