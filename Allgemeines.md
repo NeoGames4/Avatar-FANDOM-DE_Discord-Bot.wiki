@@ -178,7 +178,7 @@ Der Bot bietet umfangreiche Funktionen rund um das deutschsprachige Avatar Fando
   <tr>
     <td>Rollen verwalten</td>
     <td>Manage roles</td>
-    <td>Strikt empfohlen (für das Verifikationssystem vorausgesetzt)</td>
+    <td>Strikt empfohlen (für das Verifikationssystem und die Zuweisung der AdM-Wahlbenachrichtigungsrolle vorausgesetzt)</td>
   </tr>
   <tr>
     <td>Nicknames verwalten</td>
@@ -191,9 +191,9 @@ Der Bot bietet umfangreiche Funktionen rund um das deutschsprachige Avatar Fando
     <td>Strikt empfohlen (für die Hyperlink-Konvertierung vorausgesetzt)</td>
   </tr>
   <tr>
-    <td>Reaktionen hinzufügen</td>
-    <td>Add reactions</td>
-    <td>Strikt empfohlen (speziell für die Hyperlink-Konvertierung nützlich, wird in weiteren Systemen verwendet)</td>
+    <td>Externe Emojis verwenden</td>
+    <td>Use external emojis</td>
+    <td>Strikt empfohlen (um Designfehler der Figuren und weiterer Darstellungen zu vermeiden)</td>
   </tr>
   <tr>
     <td>Nachrichtenverlauf anzeigen</td>
@@ -206,14 +206,14 @@ Der Bot bietet umfangreiche Funktionen rund um das deutschsprachige Avatar Fando
     <td>Empfohlen</td>
   </tr>
   <tr>
-    <td>Externe Emojis verwenden</td>
-    <td>Use external emojis</td>
-    <td>Empfohlen (um Designfehler beispielsweise im Pet-Shop zu vermeiden)</td>
+    <td>Reaktionen hinzufügen</td>
+    <td>Add reactions</td>
+    <td>Empfohlen</td>
   </tr>
   <tr>
     <td>Administrator</td>
     <td>Administrator</td>
-    <td>Empfohlen (um Fehler welche durch einen Mangel einer Berechtigung entstehen könnten vollkommen zu präventieren)</td>
+    <td>Empfohlen (um Fehler durch mangelnde Berechtigungen vollkommen zu präventieren)</td>
   </tr>
 </tbody>
 </table>
