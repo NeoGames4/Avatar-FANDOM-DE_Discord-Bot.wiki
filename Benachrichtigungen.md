@@ -1,3 +1,7 @@
-Benachrichtigungen (in Arbeit)
+Der Bot bietet verschiedene Benachrichtigungsdienste an. Diese können im Einstellungsmenü durch `%settings` konfiguriert werden (siehe [[Konfiguration]]).
 ## AdM-Benachrichtigung
+Monatlich wird im Avatar-Wiki der sogenannte "Artikel des Monats" (AdM) gewählt ([mehr erfahren](https://avatar.fandom.com/de/wiki/Avatar-Wiki:Artikel_des_Monats)). Durch das Aktivieren dieser Benachrichtigung, können die Servermitglieder über den neuen AdM in einem bestimmten Textkanal benachrichtigt werden. Dem bei werden einige Statistiken über diverse Fortschritte seit der letzten Wahl beigefügt.
+## AdM-Wahlbenachrichtigung
+Ist diese Benachrichtigung aktiv, so wird sowohl am 20. Tag des Monats, als auch am 28. Tag des Monats eine AdM-Wahlbenachrichtigung entsendet. Alle Mitglieder mit der AdM-Wahlbenachrichtigungsrolle werden zudem @erwähnt. Diese Rolle kann über den `%adm-vote-role`-Befehl von jedem Mitglied selbstständig erworben werden, falls der Befehl aktiviert werden sollte. Alternativ kann von der Serveradministration über `%adm-vote-dialog` eine Nachricht generiert werden, unter welcher ein Button die gleiche Funktion erfüllt.
 ## Letzte Änderungen-Benachrichtigung
+Sollte ein Textkanal für die Benachrichtigung über die Letzten Änderungen gesetzt worden sein, dann werden dortige Servermitglieder bei jeder Aktivität im Wiki (darunter Bearbeitungen, aber auch Forumsbeiträge) über eine einfache Nachricht mit einer kleinen Übersicht benachrichtigt.
