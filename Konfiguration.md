@@ -1,46 +1,38 @@
-Im folgenden Artikel wird Schritt für Schritt beschrieben, wie der Bot konfiguriert werden sollte und kann.
+Im folgenden Artikel wird Schritt für Schritt beschrieben, wie der Bot konfiguriert werden kann.
 
 # Schritt 1: Einladung
 1.1 Klicke [hier](https://discord.com/oauth2/authorize?client_id=779835391317508136&permissions=940042304&scope=bot) um auf die Einladungsseite des Bots zu gelangen. Wähle den Server aus, auf welchem der Bot aktiv sein soll und drücke "Weiter".
 <br>
-1.2 Im Folgefenster wirst Du gebeten, alle vom Bot angefragten Berechtigungen zu autorisieren. Es wird empfohlen, alle Berechtigungen zu akzeptieren, um ein anständiges Funktionieren gewährleisten zu können. Unten findest Du eine Liste, in welcher nochmal alle Berechtigungen, sowie deren Zweck und Priorität zu finden sind. Klicke zuletzt auf "Autorisieren". Der Bot sollte nun dem Server beitreten.
+1.2 Im Folgefenster wirst Du gebeten, alle vom Bot angefragten Berechtigungen zu autorisieren. Es wird empfohlen, alle Berechtigungen zu akzeptieren, um eine anständige und erwartungsgemäße Funktionsweise gewährleisten zu können. Unter [[Allgemeines]] oder auch unten findest Du eine Liste, in welcher nochmal alle Berechtigungen, sowie deren Zweck und Priorität zu finden sind. Klicke zuletzt auf "Autorisieren". Der Bot sollte nun dem Server beitreten.
 
 # Schritt 2: %settings-Konfiguration
-2.1 Überprüfe zunächst die Reaktionsfähigkeit des Bots. Nutze dazu am Besten %help und siehe dich erstmal um. Falls der Bot nicht reagiert, versuche in einer sonst leeren Nachricht zu @erwähnen. Falls er weiterhin nicht reagiert, vergewissere Dich, dass der Bot in diesem Kanal über Lese- und Schreibberechtigungen verfügt. Bei weiteren Problemen, besuche [[Hilfe]] oder den [[Testserver|Allgemeines]].
+2.1 Überprüfe zunächst die Reaktionsfähigkeit des Bots. Nutze dazu am Besten %help und siehe dich erstmal um. Falls der Bot nicht reagiert, versuche in einer sonst leeren Nachricht den Bot zu @erwähnen. Falls er weiterhin nicht reagiert, vergewissere Dich, dass der Bot in diesem Kanal über Lese- und Schreibberechtigungen verfügt. Bei weiteren Problemen, besuche [[Hilfe]] oder den [[Testserver|Allgemeines]].
 <br>
-2.2 Nachdem Du Dich ein wenig mit dem Bot anvertraut hast (indem Du beispielsweise ein paar Befehle [siehe `%help` oder [[Funktionen]]] ausprobiert hast), kannst Du %settings verwenden um die Einstellungsübersicht zu öffnen. Die Einstellungsübersicht ist unterteilt in drei Abschnitte: Bot, Wiki und Verifikation. Jeder Abschnitt verfügt über diverse Einstellungen. Durch ein Schweben des Mauszeigers über den Einstellungsnamen lässt sich eine kurze Beschreibung anzeigen. Neben dem blau-markierten Einstellungsnamen ist der derzeitig zugeordnete Wert gelistet. Unter der Einstellung wird in einem Zitatblock beschrieben, wie die entsprechende Einstellung verändert werden kann.
+2.2 Nachdem Du Dich ein wenig mit dem Bot anvertraut hast (indem Du beispielsweise ein paar Befehle [siehe `%help` oder [[Funktionen]]] ausprobiert hast), kannst Du über `%settings` die Einstellungsübersicht öffnen. Die Einstellungsübersicht ist unterteilt in mehrere Seiten mit diversen Einstellungen. Über die äußersten Buttons unterhalb der Nachricht können durch diese navigiert werden.
+
 ## Präfix
-Der Präfix ist der Textabschnitt vor jedem Befehl. Standardmäßig besteht er aus einem Prozentzeichen ('%'). Durch diesen Präfix wird dem Bot eine Befehlsanfrage signalisiert. Durch `%settings prefix <Präfix/reset>` kann der Präfix (zurück)gesetzt werden.<br>
-Beispiel: `%settings prefix w!` ändert den Präfix auf w!. Künftig muss dann beispielsweise `w!help` oder `w!settings` verwendet werden.<br>
-Durch das @erwähnen des Bots in einer sonst leeren Nachricht kann durch das Einbinden von "prefix-reset" der Präfix zurückgesetzt werden.
+Der Präfix ist der Textabschnitt vor jedem Befehl. Standardmäßig besteht er aus einem Prozentzeichen ('%'). Durch diesen Präfix wird dem Bot eine Befehlsanfrage signalisiert. Seine Länge kann zwischen 1 bis 5 (beide inklusive) Zeichen betragen, darf aber weder mit einem Punkt ('.'), noch mit dem Shortcut-Präfix beginnen.
 
 ## Shortcut-Präfix
-Der Shortcut-Präfix ist der Präfix für die [[Shortcut-Befehle|Shortcuts]]. Er besteht standardmäßig aus einem Punkt ('.'). Durch die Eingabe von `%settings shortcut-prefix <Präfix/off/reset>` kann der Präfix (zurück)gesetzt werden. Wird 'off' als Argument verwendet, so werden Shortcuts serverweit deaktiviert.<br>
-Beispiel: `%settings shortcut-prefix !` ändert den Shortcut-Präfix auf !.<br>
-Auch dieser Präfix kann durch ein Erwähnen des Bots sowie der Einbindung von "prefix-reset" zurückgesetzt werden. Der Shortcut-Präfix kann nicht dem (Haupt)präfix entsprechen.
+Der Shortcut-Präfix ist der Präfix für die [[Shortcut-Befehle|Shortcuts]]. Er besteht standardmäßig aus einem Punkt ('.') und kann ebenfalls zwischen 1 und 5 Zeichen lang sein. Indem "off" angegeben oder das Textfeld leer gelassen wird können Shortcuts serverweit deaktiviert werden. Der Shortcut-Präfix darf nicht mit einem Prozentzeichen ('%') oder dem (Haupt-)Präfix beginnen.
 
 ## AdM-Benachrichtigung
-Durch diese Einstellung kann die [[AdM-Benachrichtigung|Benachrichtigungen]] aktiviert werden. Das geschieht durch das Setzen eines Textkanals mit `%settings adm-notification <#kanal/off>`. Durch das Angeben von 'off' kann die Funktion deaktiviert werden.<br>
-Beispiel: `%settings adm-notification #adm`
+Durch diese Einstellung kann die [[AdM-Benachrichtigung|Benachrichtigungen]] aktiviert werden. Dafür ist das Angeben eines bestimmten Textkanals erforderlich. In diesem werden dann die Servermitglieder nach einer neuen Wahl des Artikel des Monats benachrichtigt.
 
-## RecentChanges-Benachrichtigung
-Ist diese Option aktiviert, benachrichtigt der Bot die Nutzer des entsprechenden Kanals bei Aktivitäten (Bearbeitungen, Beiträge, …) im Wiki (siehe [[Benachrichtigungen]]). Diese Option lässt sich mit `%settings recentchanges-notification <#Kanal/off>` konfigurieren. Auch hier kann die Funktion durch ein 'off' wieder deaktiviert werden.<br>
-Beispiel: `%settings recentchanges-notification #recent-changes`
+## AdM-Wahlbenachrichtigung
+Indem eine AdM-Wahlbenachrichtigungsrolle gesetzt wird, können sich Servermitglieder zur Wahl des Artikel des Monats über die entsprechende Rolle @erwähnen lassen. Zudem kann ein Textkanal festgelegt werden, welcher für diese [[Benachrichtigungen]] verwendet wird.<br>Ferner ist es möglich, den Befehl `%adm-vote-role` zu aktivieren oder zu deaktivieren. Durch diesen Befehl können sich Mitglieder selbstständig die Rolle zuweisen oder entfernen lassen.<br>Über `%adm-vote-dialog` hingegen kann die Serveradministration eine Nachricht generieren lassen, über welche über einen Button ebenfalls die Rolle gewonnen oder entnommen werden kann.
+
+## Letzte Änderungen-Benachrichtigung
+Ist diese Option aktiviert, benachrichtigt der Bot die Nutzer des entsprechenden Textkanals bei Aktivitäten (Bearbeitungen, Beiträge, …) im Wiki (siehe [[Benachrichtigungen]]).
 
 ## Artikel-Hyperlink-Einbettungen
-[[Automatische Einbettungen|Artikel-Hyperlink-Einbettung]] von Hyperlinks in Textnachrichten der Nutzer können durch `%settings article-embeds <on/off>` aktiviert oder deaktiviert werden.<br>
-Beispiel: `%settings article-embeds on`
+Durch [[diese Funktion|Artikel-Hyperlink-Einbettung]] werden Artikelerwähnungen wie "`[[Aang]]`" automatisch in anklickbare Hyperlinks umgewandelt.
 
-## Verification-Role
-Mit dem `%settings verification-role <Rollen-ID/off>`-Befehl kann die Verifikationsrolle festgelegt werden (siehe [[Verifikationssystem]]). Durch die Angabe von 'off' wird die Funktion serverweit deaktiviert. Um die gewünschte Rollen-ID zu erhalten, gehe in die Benutzereinstellungen (über das Zahnrad unten links), dann zu "Erweitert" und aktiviere die Option "Entwicklermodus". Nun wechsle in die Servereinstellungen, klicke auf "Rollen" und drücke durch einen Rechtsklick auf die gewünschte künftige Verification-Role und wähle "ID kopieren". Die Rollen-ID sollte sich jetzt in Deiner Zwischenablage befinden und über STRG+v (Windows & Linux) beziehungsweise CMD+v (macOS) eingefügt werden können.<br>
-Beispiel: `%settings verification-role 123456787654321`
-
-## Anti-Verification-Role
-Die Anti-Verification-Role als Gegenstück zur Verification-Role kann mit `%settings anti-verification-role <Rollen-ID/off>` definiert werden. Die Funktion dieser Rolle kann unabhängig von der allgemeinen Verifikationsfunktion durch die Angabe von "off" deaktiviert werden.<br>
-Beispiel: `%settings anti-verification-role 123456787654321`
+## Verifizierung
+Der Bot erlaubt es zudem das [[Verifikationssystem]] zu aktivieren. Dafür kann eine Verifizierungsrolle und optional auch eine Anti-Verifizierungsrolle konfiguriert werden. Servermitglieder, welche über `%verifiy` den Besitz ihres Fandom-Accounts verifiziert haben erhalten dann die Verifizierungsrolle. Andernfalls wird ihnen die Anti-Verifizierungsrolle zugewiesen – sofern diese gegeben ist.
 
 # Hilfe
-Du kannst Dich gerne jederzeit auf dem [Bot-Testserver](https://discord.com/invite/hj6DqeaQJS) melden, falls Du Hilfe benötigen solltest oder etwaige Probleme aufgetreten sind (besonders bei Letzterem bitten wir gar darum). Ansonsten könnte [[Hilfe]] weiterhelfen.
+Du kannst Dich gerne jederzeit auf dem [Bot-Testserver](https://discord.com/invite/hj6DqeaQJS) melden, falls Du Hilfe benötigen solltest oder etwaige Probleme aufgetreten sind (besonders bei Letzterem bitten wir darum). Ansonsten könnte auch [[Hilfe]] helfen.
 
 # Berechtigungen
 <html>
@@ -81,7 +73,7 @@ Du kannst Dich gerne jederzeit auf dem [Bot-Testserver](https://discord.com/invi
   <tr>
     <td>Rollen verwalten</td>
     <td>Manage roles</td>
-    <td>Strikt empfohlen (für das Verifikationssystem vorausgesetzt)</td>
+    <td>Strikt empfohlen (für das Verifikationssystem und die Zuweisung der AdM-Wahlbenachrichtigungsrolle vorausgesetzt)</td>
   </tr>
   <tr>
     <td>Nicknames verwalten</td>
@@ -94,9 +86,9 @@ Du kannst Dich gerne jederzeit auf dem [Bot-Testserver](https://discord.com/invi
     <td>Strikt empfohlen (für die Hyperlink-Konvertierung vorausgesetzt)</td>
   </tr>
   <tr>
-    <td>Reaktionen hinzufügen</td>
-    <td>Add reactions</td>
-    <td>Strikt empfohlen (speziell für die Hyperlink-Konvertierung nützlich, wird in weiteren Systemen verwendet)</td>
+    <td>Externe Emojis verwenden</td>
+    <td>Use external emojis</td>
+    <td>Strikt empfohlen (um Designfehler der Figuren und weiterer Darstellungen zu vermeiden)</td>
   </tr>
   <tr>
     <td>Nachrichtenverlauf anzeigen</td>
@@ -109,14 +101,14 @@ Du kannst Dich gerne jederzeit auf dem [Bot-Testserver](https://discord.com/invi
     <td>Empfohlen</td>
   </tr>
   <tr>
-    <td>Externe Emojis verwenden</td>
-    <td>Use external emojis</td>
-    <td>Empfohlen (um Designfehler beispielsweise im Pet-Shop zu vermeiden)</td>
+    <td>Reaktionen hinzufügen</td>
+    <td>Add reactions</td>
+    <td>Empfohlen</td>
   </tr>
   <tr>
     <td>Administrator</td>
     <td>Administrator</td>
-    <td>Empfohlen (um Fehler welche durch einen Mangel einer Berechtigung entstehen könnten vollkommen zu präventieren)</td>
+    <td>Empfohlen (um Fehler durch mangelnde Berechtigungen vollkommen zu präventieren)</td>
   </tr>
 </tbody>
 </table>
