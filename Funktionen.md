@@ -79,8 +79,8 @@ Eine schnelle Übersicht über alle Funktionen.
     <td>%top</td>
   </tr>
   <tr>
-    <td>%verify [&lt;Wiki-Nickname&gt;]</td>
-    <td>Verifiziert den Besitz eines FANDOM-Accounts (Argument nur nötig, falls der Discord-Nickname nicht dem Wiki-Nicknamen entspricht)</td>
+    <td>%verify [&lt;FANDOM-Name&gt;]</td>
+    <td>Verifiziert den Besitz eines FANDOM-Accounts (Argument nur nötig, falls der Discord-Nickname nicht dem FANDOM-Namen entspricht)</td>
     <td>/</td>
     <td>%verify<br>%verify NeoGames4</td>
   </tr>
@@ -101,6 +101,18 @@ Eine schnelle Übersicht über alle Funktionen.
     <td>Gibt aktuelle Aktivitäten im Wiki zurück</td>
     <td>/</td>
     <td>%wiki</td>
+  </tr>
+  <tr>
+    <td>%adm-vote-dialog</td>
+    <td>Versendet eine Dialognachricht unter welcher Servermitglieder ihren Besitz der AdM-Wahlbenachrichtigungsrolle verwalten können. Setzt die Berechtigung "Server verwalten" ("Manage server") voraus</td>
+    <td>/</td>
+    <td>%adm-vote-dialog</td>
+  </tr>
+  <tr>
+    <td>%adm-vote-role</td>
+    <td>Weist einem die AdM-Wahlbenachrichtigungsrolle zu oder entfernt diese, sofern der Befehl aktiviert worden ist</td>
+    <td>/</td>
+    <td>%adm-vote-role</td>
   </tr>
 </tbody>
 </table>
@@ -125,9 +137,9 @@ Eine schnelle Übersicht über alle Funktionen.
 </thead>
 <tbody>
   <tr>
-    <td>%user [&lt;Benutzername#Tag|ID|@Erwähnung&gt;]</td>
-    <td>Gibt Benutzerstatistiken zurück</td>
-    <td>%benutzer</td>
+    <td>%user [&lt;Discord-Name#Tag|ID|@Erwähnung&gt;]</td>
+    <td>Gibt Accountstatistiken zurück</td>
+    <td>%benutzer<br>%benutzerin<br>%benutzer*in</td>
     <td>%user<br>%user @T19S<br>%user Korra2000#1234<br>%user 360101926404358144</td>
   </tr>
   <tr>
@@ -241,6 +253,12 @@ Eine schnelle Übersicht über alle Funktionen.
 </thead>
 <tbody>
   <tr>
+    <td>%tictactoe &lt;@Erwähnung&gt;</td>
+    <td>Startet eine Runde Tic Tac Toe gegen eine*n Gegenspieler*in</td>
+    <td>/</td>
+    <td>%tictactoe @NeoGames4</td>
+  </tr>
+  <tr>
     <td>%urbandictionary &lt;Wort&gt;</td>
     <td>Gibt die Definition eines Wortes gemäß Urban Dictionary wieder (überwiegend auf Englisch)</td>
     <td>%urban</td>
@@ -251,6 +269,18 @@ Eine schnelle Übersicht über alle Funktionen.
     <td>Sendet eine Nachricht im Namen des Bots</td>
     <td>/</td>
     <td>%say Hallo!</td>
+  </tr>
+  <tr>
+    <td>%pro</td>
+    <td>Gibt Informationen bezüglich der Pro-Mitgliedschaft zurück</td>
+    <td>%premium</td>
+    <td>%pro</td>
+  </tr>
+  <tr>
+    <td>%pro-member</td>
+    <td>Sendet eine Liste aller Pro-Mitglieder</td>
+    <td>%pro-mitglieder</td>
+    <td>%pro-member</td>
   </tr>
   <tr>
     <td>%settings [&lt;Einstellungs-ID&gt;] [&lt;Wert&gt;]</td>
@@ -265,10 +295,10 @@ Eine schnelle Übersicht über alle Funktionen.
     <td>%bot</td>
   </tr>
   <tr>
-    <td>%privacy-policy</td>
-    <td>Gibt die Datenschutzerklärung des Bots wieder</td>
-    <td>%privacy</td>
-    <td>%privacy-policy</td>
+    <td>%legal</td>
+    <td>Gibt rechtliche Informationen bezüglich des Bots wieder (darunter Nutzungsbedingungen und die Datenschutzerklärung)</td>
+    <td>%terms<br>%privacy</td>
+    <td>%legal</td>
   </tr>
 </tbody>
 </table>
@@ -328,7 +358,7 @@ Eine schnelle Übersicht über alle Funktionen.
   <tr>
     <th>Befehl</th>
     <th>Beschreibung</th>
-    <th>Cooldown</th>
+    <th>Cool-Down</th>
     <th>Aliase</th>
     <th>Beispiele</th>
   </tr>
@@ -344,13 +374,27 @@ Eine schnelle Übersicht über alle Funktionen.
   <tr>
     <td>%gamble [&lt;Einsatz|all&gt;]</td>
     <td>Verwettet den gesetzten virtuellen Geldbetrag, wodurch entweder ein Gewinn oder ein Verlust entsteht. Dieser macht einen zufälligen Anteil (mindestens die Hälfte) des Einsatzes aus</td>
-    <td>30 s</td>
+    <td>5 s</td>
     <td>/</td>
     <td>%gamble 10</td>
   </tr>
   <tr>
+    <td>%tictactoe</td>
+    <td>Startet eine Runde Tic-Tac-Toe gegen den Bot und stellt unter Umständen einen Geldbetrag, XP und Sparks aus</td>
+    <td>30 min</td>
+    <td>/</td>
+    <td>%tictactoe</td>
+  </tr>
+  <tr>
+    <td>%duel &lt;@Erwähnung&gt; &lt;Betrag&gt;</td>
+    <td>Fordert eine andere Person zu einem Duell heraus</td>
+    <td>/ (erneut ab 00:00 Uhr nutzbar)</td>
+    <td>%fight</td>
+    <td>%duel @NeoGames4 1322</td>
+  </tr>
+  <tr>
     <td>%daily</td>
-    <td>Löst das Privileg einer täglichen Belohnung – aus virtuellem Geld bestehend – ein</td>
+    <td>Löst das Privileg einer täglichen Belohnung – aus virtuellem Geld, XP und Sparks bestehend – ein</td>
     <td>/ (erneut ab 00:00 Uhr nutzbar)</td>
     <td>/</td>
     <td>%daily</td>
@@ -370,6 +414,13 @@ Eine schnelle Übersicht über alle Funktionen.
     <td>%sell 1 Bimsstein</td>
   </tr>
   <tr>
+    <td>%offer &lt;Anzahl&gt; &lt;Gegenstand&gt; &lt;@Erwähnung&gt; &lt;Preis&gt;</td>
+    <td>Bietet anderen bestimmte Gegenstände zu einem spezifischen Preis an</td>
+    <td>/</td>
+    <td>/</td>
+    <td>%offer 1 Luftschwert @NeoGames4 1322</td>
+  </tr>
+  <tr>
     <td>%buy [&lt;Produkt&gt;]</td>
     <td>Öffnet den Shop beziehungsweise ermöglicht es, gewisse Produkte zu erwerben</td>
     <td>/</td>
@@ -377,11 +428,46 @@ Eine schnelle Übersicht über alle Funktionen.
     <td>%buy Haustierkaffee<br>%shop</td>
   </tr>
   <tr>
-    <td>%profile [&lt;@Erwähnung|ranking&gt;]</td>
-    <td>Gibt Informationen über ein Benutzerprofil wieder oder ermöglicht es, eines zu erstellen. Durch die Angabe von "ranking" kann eine serverweite Rangliste ausgegeben werden</td>
+    <td>%profile [&lt;@Erwähnung|ranking|manage&gt;]</td>
+    <td>Gibt Informationen über ein Benutzerprofil wieder oder ermöglicht es, eines zu erstellen. Durch die Angabe von "ranking" kann eine serverweite Rangliste ausgegeben werden. Durch die Angabe von "manage" hingegen können das Konto und das zugehörige Profil verwaltet werden</td>
     <td>/</td>
     <td>%profil<br>%balance<br>%money</td>
-    <td>%profile<br>%profile @NeoGames4<br>%profile ranking</td>
+    <td>%profile<br>%profile @NeoGames4<br>%profile ranking<br>%profile manage</td>
+  </tr>
+  <tr>
+    <td>%skills</td>
+    <td>Öffnet eine Übersicht über alle Fähigkeiten</td>
+    <td>/</td>
+    <td>/</td>
+    <td>%skills</td>
+  </tr>
+  <tr>
+    <td>%characters</td>
+    <td>Zeigt eine Übersicht über alle Figuren</td>
+    <td>/</td>
+    <td>%figures<br>%figuren</td>
+    <td>%characters</td>
+  </tr>
+  <tr>
+    <td>%tictactoe bot</td>
+    <td>Fordert den Bot in Tic-Tac-Toe entgegen XP heraus</td>
+    <td>/ (nur für Pro-Mitglieder verfügbar)</td>
+    <td>/</td>
+    <td>%tictactoe bot</td>
+  </tr>
+  <tr>
+    <td>%train</td>
+    <td>Startet eine Trainingseinheit zum Gewinn von Sparks und XP</td>
+    <td>5 min</td>
+    <td>%training<br>%trainieren</td>
+    <td>%train</td>
+  </tr>
+  <tr>
+    <td>%setdescription &lt;Beschreibung&gt;</td>
+    <td>Setzt die Profilbeschreibung</td>
+    <td>/ (nur für Pro-Mitglieder verfügbar)</td>
+    <td>/</td>
+    <td>%setdescription Mein **[Twitter](https://twitter.com/NeoGames4)**</td>
   </tr>
   <tr>
     <td>%pet</td>
@@ -425,6 +511,27 @@ Eine schnelle Übersicht über alle Funktionen.
     <td>/</td>
     <td>%pet buy<br>%pet buy Luftbison Naga</td>
   </tr>
+  <tr>
+    <td>%pet manage</td>
+    <td>Verwaltet ein Haustier</td>
+    <td>/</td>
+    <td>%pet verwalten</td>
+    <td>%pet manage</td>
+  </tr>
+  <tr>
+    <td>%pet sell</td>
+    <td>Verkauft das Haustier für einen bestimmten Wert (siehe `%pet manage`, Bestätigung erforderlich)</td>
+    <td>/</td>
+    <td>%pet verkaufen</td>
+    <td>%pet sell</td>
+  </tr>
+  <tr>
+    <td>%pet search</td>
+    <td>Sucht das Haustier, nachdem es nach 30 tägiger Inaktivität weg gelaufen ist (siehe `%pet` für den zuzahlenden Geldbetrag)</td>
+    <td>/</td>
+    <td>/</td>
+    <td>%pet search</td>
+  </tr>
 </tbody>
 </table>
 </html>
@@ -439,9 +546,10 @@ Eine schnelle Übersicht über alle Funktionen.
 
 # Benachrichtigungen
 * AdM-Benachrichtigung
+* AdM-Wahlbenachrichtigung
 * Letzte Änderungen-Benachrichtigung
 <br>Siehe [[Benachrichtigungen]]
 
 # Sonstiges
 * Artikel-Hyperlink-Einbettung ([[Artikel-Hyperlink-Einbettung]])
-* Verifikationssystem ([[Verifikationssystem]])
+* Verifizierungssystem ([[Verifikationssystem]])
