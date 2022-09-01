@@ -5,7 +5,7 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 <caption>Avatar Fandom DE</caption>
 <tr>
  <th>Version</th>
- <td>1.0.834</td>
+ <td>1.0.836</td>
 </tr>
 <tr>
  <th>Entwicklungsstadium</th>
@@ -42,7 +42,16 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 Der Bot bietet umfangreiche Funktionen rund um das deutschsprachige Avatar Fandom. So können beispielsweise Artikel, Statistiken, Letzte Änderungen, Blog-Beiträge und Benutzer in Discord aufgerufen, das Wiki durchsucht und Discord-Benutzer verifiziert werden. Dazu gibt es Funktionen wie eine automatische Ersetzung von Artikel-Erwähnungen wie "`[[Aang]]`" durch [Hyperlinks](https://de.wikipedia.org/wiki/Hyperlink), oder eine automatische Benachrichtigung nach der Festlegung des neuen Artikel des Monats. Des Weiteren ist der Bot gefüllt mit nützlichen Informationen für künftige Wiki-Autoren, interessanten Fakten rund um das Avatar-Universum und Iroh-Zitaten! Erwähnenswert ist zudem selbstverständlich das Currency- und Pet-System, welches erlaubt, ein virtuelles Haustier (beispielsweise ein Himmelsbison) zu besitzen und sich um dieses zu kümmern, um Level aufzusteigen und gegen andere im Kampf anzutreten.
 
 ## Changelog
-### Changelog für 1.0.833 und neuere
+### Changelog für 1.0.836 und neuere
+* Die Benachrichtigungen für Diskussionsbeiträge wurden wieder eingeführt (ermöglicht durch die [JFandomAPI](https://github.com/NeoGames4/JFandomAPI))
+* `%work`-System überarbeitet: `%job` und `%jobs` hinzugefügt (es kann nun zwischen mehreren Berufen mit verschiedenen Eigenschaften gewählt werden)
+* Diskussionsbeiträge in `%stats` zusammengefasst, der AdM-Benachrichtigung hinzugefügt und das Abrufen der zeitlichen Entwicklung ermöglicht
+* Die HP in einem `%duel`-Duell starten ab sofort bei 16 HP statt 20 HP
+* Kleine Optimierungen bezüglich verschiedener Informationstexte
+* Fix: Falsche `%profile ranking`-Sortierung
+* Weitere Fehler behoben<br>
+– 01. September 2022, 23:56 Uhr
+### Changelog für 1.0.833
 * Die Benachrichtigungen für letzte Änderungen wurden aktualisiert (ermöglicht durch die [JFandomAPI](https://github.com/NeoGames4/JFandomAPI))
 * Sämtliche Optimierungen im Bereich des Datenschutzes, Logs und mehr
 * `%verify`-Meldungen bleiben nur temporär bestehen und werden automatisch gelöscht
