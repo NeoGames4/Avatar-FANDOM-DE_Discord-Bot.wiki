@@ -4,6 +4,7 @@ Für den Großteil der Funktionen ist ein Konto erforderlich, welches durch `%pr
 # Geld verdienen
 Für viele Aktionen wird virtuelles Geld (im Häufigen auch nur "Geld") benötigt. Dieses wird in '`❂`' gezählt (einfachkeitshalber "Münzen").
 ## Arbeiten
+**Achtung: Seit der Version 1.0.836 ist dieser Eintrag veraltet und kann Unstimmigkeiten beinhalten.**<br>
 `%work` ist eine der gängigsten Methoden Geld zu verdienen. Der Befehl ist einmal die Stunde nutzbar und kann je nach Level 50 ❂ bis 1490 ❂ zurückgeben (der Geldbetrag ist proportional zum Level, Benutzer\*innen des ersten Levels können höchstens 210 ❂ erreichen). Zudem können 10 bis 50 XP und mit 30 prozentiger Wahrscheinlichkeit verschiedene Gegenstände gewonnen werden.<br>
 Um ausreichend gut zu arbeiten und die Gewinne zu erhalten muss ein\*e Charakter*in oder ein Organisationstitel aus der Avatar-Welt entschlüsselt werden.
 ## Minispiele
