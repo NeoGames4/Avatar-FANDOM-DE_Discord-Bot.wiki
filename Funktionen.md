@@ -366,10 +366,24 @@ Eine schnelle Übersicht über alle Funktionen.
 <tbody>
   <tr>
     <td>%work</td>
-    <td>Stellt dem Anwender einen kleinen virtuellen Geldbetrag aus, welcher vom Level, dem Zufall und einer erfolgreichen Aufgabenlösung abhängt</td>
-    <td>1 h</td>
+    <td>Stellt der anwendenden Person einen kleinen virtuellen Geldbetrag aus, welcher vom Level, dem Zufall, dem Beruf und der Berufserfahrung abhängt.</td>
+    <td>Berufsabhängig (0.0 h bis 4.0 h)</td>
     <td>/</td>
     <td>%work</td>
+  </tr>
+  <tr>
+    <td>%job &lt;apply|cancel&gt; [&lt;Berufsname&gt;]</td>
+    <td>Stellt Informationen über den derzeitigen Beruf bereit und verwaltet diesen.</td>
+    <td>/</td>
+    <td>/</td>
+    <td>%job apply Polizist:in<br>%job cancel</td>
+  </tr>
+  <tr>
+    <td>%jobs</td>
+    <td>Listet alle existierenden Berufe auf.</td>
+    <td>/</td>
+    <td>/</td>
+    <td>%jobs</td>
   </tr>
   <tr>
     <td>%gamble [&lt;Einsatz|all&gt;]</td>
