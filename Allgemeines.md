@@ -47,7 +47,8 @@ Der Bot bietet umfangreiche Funktionen rund um das deutschsprachige Avatar Fando
 * Berufsdaten angepasst
 * Anmerkungen und Informationen erweitert und optimiert
 * Bei `%job apply [Berufsname]` kann nun auch die rein männliche oder rein weibliche Form des Begriffes gewählt werden
-* Fehler behoben: Die Benachrichtigungen für letzte Änderungen sollten ab sofort wieder funktionieren
+* Fehler behoben: Die Benachrichtigungen für letzte Änderungen sollten ab sofort wieder funktionieren<br>
+– 03. September 2022, 15:32 Uhr
 ### Changelog für 1.0.836
 * Die Benachrichtigungen für Diskussionsbeiträge wurden wieder eingeführt (ermöglicht durch die [JFandomAPI](https://github.com/NeoGames4/JFandomAPI))
 * `%work`-System überarbeitet: `%job` und `%jobs` hinzugefügt (es kann nun zwischen mehreren Berufen mit verschiedenen Eigenschaften gewählt werden)
