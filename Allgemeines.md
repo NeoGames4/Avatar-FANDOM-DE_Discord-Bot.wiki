@@ -5,7 +5,7 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 <caption>Avatar Fandom DE</caption>
 <tr>
  <th>Version</th>
- <td>1.0.837</td>
+ <td>1.0.840</td>
 </tr>
 <tr>
  <th>Entwicklungsstadium</th>
@@ -42,7 +42,11 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 Der Bot bietet umfangreiche Funktionen rund um das deutschsprachige Avatar Fandom. So können beispielsweise Artikel, Statistiken, Letzte Änderungen, Blog-Beiträge und Benutzer in Discord aufgerufen, das Wiki durchsucht und Discord-Benutzer verifiziert werden. Dazu gibt es Funktionen wie eine automatische Ersetzung von Artikel-Erwähnungen wie "`[[Aang]]`" durch [Hyperlinks](https://de.wikipedia.org/wiki/Hyperlink), oder eine automatische Benachrichtigung nach der Festlegung des neuen Artikel des Monats. Des Weiteren ist der Bot gefüllt mit nützlichen Informationen für künftige Wiki-Autoren, interessanten Fakten rund um das Avatar-Universum und Iroh-Zitaten! Erwähnenswert ist zudem selbstverständlich das Currency- und Pet-System, welches erlaubt, ein virtuelles Haustier (beispielsweise ein Himmelsbison) zu besitzen und sich um dieses zu kümmern, um Level aufzusteigen und gegen andere im Kampf anzutreten.
 
 ## Changelog
-### Changelog für 1.0.837 und neuere
+### Changelog für 1.0.840 und neuere
+* `%jobs` zeigt nun auch die verbleibende Erholungsdauer
+* Fehler behoben: Die Benachrichtigungen für letzte Änderungen funktionieren ab sofort wieder<br>
+– 09. September 2022, 17:22 Uhr
+### Changelog für 1.0.837
 * `%jobs`-Sortierung optimiert
 * Berufsdaten angepasst
 * Anmerkungen und Informationen erweitert und optimiert
