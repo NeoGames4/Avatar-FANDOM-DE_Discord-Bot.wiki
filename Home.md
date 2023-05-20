@@ -1,5 +1,5 @@
 # Achtung
-**Dieses Wiki befindet sich noch unter Bearbeitung und ist unvollständig und könnte möglicherweise noch Ungenauigkeiten und Fehler aufweisen.**
+**Dieses Wiki befindet sich noch unter Bearbeitung und ist unvollständig und könnte möglicherweise noch Ungenauigkeiten und Fehler aufweisen. Wichtige Ankündigungen zum Bot-Betrieb geschehen auf dem [Testserver](https://discord.gg/hj6DqeaQJS). Fragen und Feedback sind selbstverständlich jederzeit herzlich Willkommen!**
 
 ***
 
