@@ -5,11 +5,11 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 <caption>Avatar Fandom DE</caption>
 <tr>
  <th>Version</th>
- <td>1.0.843</td>
+ <td>1.0.846</td>
 </tr>
 <tr>
  <th>Entwicklungsstadium</th>
- <td><a href="">Public Beta</a></td>
+ <td><a href="">Release</a> (seit 1.0.846)</td>
 </tr>
 <tr>
  <th>Geburtstag</th>
@@ -25,7 +25,7 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 </tr>
 <tr>
  <th>Serveranzahl</th>
- <td>>= 3</td>
+ <td>>= 4</td>
 </tr>
 <tr>
  <th>Einladungslink</th>
@@ -42,7 +42,15 @@ Für einen Überblick über alle Funktionen [[siehe hier|Funktionen]]. Eine Schr
 Der Bot bietet umfangreiche Funktionen rund um das deutschsprachige Avatar Fandom. So können beispielsweise Artikel, Statistiken, Letzte Änderungen, Blog-Beiträge und Benutzer in Discord aufgerufen, das Wiki durchsucht und Discord-Benutzer verifiziert werden. Dazu gibt es Funktionen wie eine automatische Ersetzung von Artikel-Erwähnungen wie "`[[Aang]]`" durch [Hyperlinks](https://de.wikipedia.org/wiki/Hyperlink), oder eine automatische Benachrichtigung nach der Festlegung des neuen Artikel des Monats. Des Weiteren ist der Bot gefüllt mit nützlichen Informationen für künftige Wiki-Autoren, interessanten Fakten rund um das Avatar-Universum und Iroh-Zitaten! Erwähnenswert ist zudem selbstverständlich das Currency- und Pet-System, welches erlaubt, ein virtuelles Haustier (beispielsweise ein Himmelsbison) zu besitzen und sich um dieses zu kümmern, um Level aufzusteigen und gegen andere im Kampf anzutreten.
 
 ## Changelog
-### Changelog für 1.0.843 und neuere
+### Changelog für 1.0.846 und neuere
+* `.adm` hinzugefügt
+* `%pet train` ist etwas einfacher geworden
+* Im `%duel` wird nun mit 16 HP, statt 20, gestartet
+* Mehr Icons, sowie kleinere Designoptimierungen im `%shop`
+* Fehler behoben: Bei `%iss` sind die Anzahl der Menschen im All und die Anzahl der Menschen auf der ISS sind nicht länger vertauscht
+* Weitere Fehler behoben, Design- sowie Sprachänderungen vorgenommen und Informationen aktualisiert<br>
+– 23. Mai 2023, 13:18
+### Changelog für 1.0.843
 * Feiertagsboni und weitere Kleinigkeiten zur Weinachtszeit hinzugefügt
 * Inventardarstellung optimiert<br>
 – 17. Dezember 2022, 14:26
