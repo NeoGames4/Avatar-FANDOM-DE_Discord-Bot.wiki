@@ -33,16 +33,19 @@ Um eine ehemalige Pro-Mitgliedschaft nachweisen zu können, werden die Discord-U
 Dazu ist zu erwähnen, dass der Bot jede Befehlseingabe in einem temporären Log speichert, selbst, wenn es den Befehl in Wirklichkeit nicht gibt (so würde die Nachricht `%hallo` im Log gezeigt werden, sollte der Bot-Präfix dem Prozentzeichen [`%`] gleich sein). Dieses Log kann ebenfalls nur vom Botbetreibenden eingesehen werden.<br>
 Falls Du eine Pro-Mitgliedschaft erworben hast, ist es wichtig, außerdem noch die Datenschutzerklärung von de.tipeee.com zu berücksichtigen.
 
+## Wie werden die Daten gespeichert?
+Seit dem 23. Mai 2023 werden alle Daten lokal auf einem selbstbetriebenen Server gespeichert. Die Daten sind unverschlüsselt und somit für die Betreibenden (uns) leicht einsehbar, um im Falle von unerwarteten Verhalten der Software schnell eingreifen und den Fehler suchen zu können. Ferner soll so eine einfache Moderation bezüglich Nutzerdaten wie Profilbeschreibungen und Haustiernamen ermöglicht werden. Es ist nicht ohne weiteres möglich, außerhalb des Heimnetzes auf das Netzwerk zuzugreifen, selbst mit den richtigen Zugangsdaten.
+
 ## Wie lösche ich meine Daten?
 Du bist jederzeit dazu berechtigt, Deine Daten zu löschen zu lassen. Öffne über den `%profile`-Befehl Deine Profilübersicht und klicke auf den "Verwalten"-Button. Über den roten Button mit der Aufschrift "Konto löschen" lassen sich dann – nach einer weiteren Bestätigung – Dein Konto und alle zugehörigen Daten löschen.
 Wichtig: Auch hier gilt; Es werden regelmäßig BackUps aller Dateien erstellt. Bis diese wiederum gelöscht werden, können gar einige Wochen vergehen.<br>Die Discord-User-IDs der Pro-Mitglieder können nicht gelöscht werden, um auch langfristig eine ehemalige Pro-Mitgliedschaft noch nachweisen zu können.
 
 ## Weiterführende Links
 [Discords Datenschutzerklärung](https://discord.com/privacy)<br>
-[DeinServerHosts Datenschutzerklärung](https://deinserverhost.de/datenschutz) (Server-Anbietende und der Speicherort)<br>
-[Tipeees Datenschutzerklärung](https://de.tipeee.com/privacy) (relevant, solltest Du eine Pro-Mitgliedschaft erwerben wollen)
+[Tipeees Datenschutzerklärung](https://de.tipeee.com/privacy) (relevant, solltest Du eine Pro-Mitgliedschaft erwerben wollen)<br>
+[DeinServerHosts Datenschutzerklärung](https://deinserverhost.de/datenschutz) (Server-Anbietende **bis zum 24. Mai 2023**)
 
-### Zuletzt aktualisiert: 04. Mai 2022
+### Zuletzt aktualisiert: 23. Mai 2023
 Wie behalten uns das Recht vor, diese Datenschutzerklärung jederzeit zu verändern. Durch das Betreten des Testservers auf Discord kann man im `#github-updates`-Kanal in einem solchen Fall benachrichtigt werden. (Gegebenenfalls muss der Kanal in #info-und-einstellungen durch den Erhalt der Bot-Updates-Rolle erst sichtbar gemacht werden.)
 
 # Nutzungsbedingungen
