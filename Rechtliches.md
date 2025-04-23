@@ -1,8 +1,7 @@
 ## Kontakt / Eigentümerinformationen
 Mika Thein<br>
-E-Mail: s66dthei@uni-bonn.de<br>
-Discord: `Mikxth#2568` (besser siehe [hier [Testserver]](https://discord.gg/hj6DqeaQJS))<br>
-Twitter: [@mikathein](https://twitter.com/mikathein)
+E-Mail: mika.t (@) uni-bonn (dot) de<br>
+Discord: `mikathein` (besser siehe [hier [Testserver]](https://discord.gg/hj6DqeaQJS))<br>
 
 # Datenschutzerklärung
 Datenschutz ist uns wichtig – und wir wollen, dass Du bestens informiert bist. Daher wird im Folgenden genau erklärt, wie, wo und welche Daten gespeichert werden und wie sie gelöscht werden können. Wichtig ist zu erwähnen, dass diese Erklärung NICHT die Datenerhebung von Discord, Tipeee, oder die anderer Dienste berücksichtigt, welche bei der Verwendung des Bots erreicht werden könnten. Die Daten, die der Bot aufrufen kann, können gegebenenfalls auch von Discord abgefangen und eingesehen werden. Alle Daten, die der Bot erhebt und verwendet, werden unsererseits nicht an Dritte weitergegeben und nur in seltensten Fällen vom Botbetreibenden (beispielsweise zur Moderation oder Fehlerbehebung) eingesehen.
@@ -49,6 +48,7 @@ Wichtig: Auch hier gilt; Es werden regelmäßig BackUps aller Dateien erstellt. 
 Wie behalten uns das Recht vor, diese Datenschutzerklärung jederzeit zu verändern. Durch das Betreten des Testservers auf Discord kann man im `#github-updates`-Kanal in einem solchen Fall benachrichtigt werden. (Gegebenenfalls muss der Kanal in #info-und-einstellungen durch den Erhalt der Bot-Updates-Rolle erst sichtbar gemacht werden.)
 
 # Nutzungsbedingungen
+'''Die Angaben bezüglich Tipeee sind nicht aktuell. Der „offizielle“ Betrieb wurde 2024 eingestellt.'''
 Dieses Dokument bezieht sich auf die Nutzungsbedingungen, welche mit der Nutzung des Discord-Bots ("Avatar Wiki DE", im Folgenden auch nur "Bot"), als auch mit dem Erwerb einer Pro-Mitgliedschaft einhergehen. Bitte lese Dir die folgenden Nutzungsbedingungen sorgfältig durch. "Discord" bezieht sich auf den US-amerikanischen Online-Dienst www.discord.com und der dazugehörigen Firma Discord, Inc. (verbunden mit Vokabeln, wie "Discordserver" [ein Server auf Discord] oder Discord-Bot [ein automatisiertes Programm, welches über die Discord-API dazu befugt ist, Aktionen auf Discord durchzuführen]). Wichtig ist, dass diese Nutzungsbedingungen den Nutzungsbedingungen von Discord und Tipeee (einer französischen Online-Plattform, erreichbar durch www.tipeee.com) untergeordnet sind und praktisch erst an sekundärer Stelle stehen. Fühle Dich bitte jederzeit frei, mich (im Folgenden dem Pluralis Auctoris nach manchmal auch als "uns" oder "wir" bezeichnet, auch der "Botbetreibende", insgesamt repräsentativ für mich als Person, als auch für den Bot) bei Fragen via E-Mail oder gar besser auf Discord oder Twitter zu erreichen (siehe oben).<br>
 Wir agieren unabhängig von Discord, FANDOM, Avatar (von Nickelodeon) und Tipeee und gehören keiner der Firmen oder Marken in jeglicher Weise an.
 
@@ -56,7 +56,7 @@ Wir agieren unabhängig von Discord, FANDOM, Avatar (von Nickelodeon) und Tipeee
 ### Textkanal
 Ein Fenster auf einem Discordserver, in welchem per Textein- und Ausgabe kommuniziert werden kann.
 ### Pro-Mitglied
-Ein:e Benutzer:in unseres Services, welche:r als "Tipper" über unsere Tipeee-Seite entgegen einer monatlichen Zahlung Anspruch auf die "Pro-Mitgliedschaft"-Belohnung erhebt. (Siehe https://de.tipeee.com/terms [zugehörige Begriffsklärung] und https://de.tipeee.com/avatarwikibot [Tipeee-Seite].)
+Ein:e Benutzer:in unseres Services, welche:r als "Tipper" über unsere Tipeee-Seite entgegen einer monatlichen Zahlung Anspruch auf die "Pro-Mitgliedschaft"-Belohnung erhebt. (Siehe https://de.tipeee.com/terms [zugehörige Begriffsklärung] und NaN [Tipeee-Seite].)
 ### Textbefehl / Befehl
 Ein spezifischer Text, auf welchen der Bot reagiert und je nach Inhalt bestimmte Funktionen durchführt. Oftmals werden diese Befehle durch einen Präfix markiert. Dieser besteht standardmäßig aus einem Prozentzeichen ("`%`"), kann aber den Discordserver weit über die Einstellungen geändert werden. Im Falle dessen ist jedes Prozentzeichen in allen gelisteten Befehlen durch den gewählten Präfix zu ersetzen.
 
@@ -98,5 +98,5 @@ Sowohl wir als auch der Bot richten sich nach den Gesetzen Deutschlands und der 
 [Discords Nutzungsbedingungen](https://discord.com/terms)<br>
 [Tipeees Nutzungsbedingungen](https://de.tipeee.com/terms)
 
-### Zuletzt aktualisiert: 11. Februar 2023
+### Zuletzt aktualisiert: 11. Februar 2023 (kleine Korrektur am 24. April 2025)
 Wie behalten uns das Recht vor, diese Nutzungsbedingungen jederzeit zu verändern. Durch das Betreten des Testservers auf Discord kann man im `#log`-Textkanal oder dem `#github-updates`-Textkanal in einem solchen Fall benachrichtigt werden. (Gegebenenfalls muss der Kanal in #info-und-einstellungen durch den Erhalt der Bot-Updates-Rolle erst sichtbar gemacht werden.) Wie auch die Datenschutzerklärung gelten neue Nutzungsbedingungen sofort, falls nicht anders beschrieben.
